@@ -15,7 +15,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 ### Templados y habitables / Temperate and habitable (10)
 
 - [ ] Aurelia — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
-- [ ] Verdantia
+- [ ] Verdantia — PNG generado con alfa real, 1254 × 1254; opacidad corregida; resolución objetivo pendiente
 - [ ] Elysara
 - [ ] Thaloria
 - [ ] Aurora
@@ -67,12 +67,12 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Gigantes gaseosos / Gas giants (6)
 
-- [ ] Jovaris
-- [ ] Zephyron
-- [ ] Nimbus Prime
-- [ ] Aetheron
-- [ ] Stormara
-- [ ] Satyrion
+- [ ] Jovaris — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Zephyron — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Nimbus Prime — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Aetheron — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Stormara — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Satyrion — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
 
 ### Exóticos / Exotic worlds (6)
 
@@ -91,3 +91,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 ## Registro piloto 01
 
 Cuatro conceptos generados mediante IA. Los tres recortes emplean máscara elíptica manual con canal alfa real; no son los activos finales y no se han reescalado. Ignara conserva la escena original porque el penacho sobresale del disco. 0 de 50 aprobados para venta. ZIP piloto entregado por separado; no alojado en este repositorio.
+
+## Registro piloto 02
+
+7 conceptos nuevos. Verdantia se generó mediante IA con transparencia; se corrigió el alfa del interior y se conserva la imagen original. Seis gigantes gaseosos proceden de un renderizador procedural con texturas de bandas, perturbaciones, tormentas e iluminación de esfera; dos llevan anillos. Los seis tienen 2048 × 2048 nativos, alfa 0–255 y esquinas transparentes. La hoja de inspección visual alterna fondos claros y oscuros; faltan pruebas de integración y revisión comercial. 11/50 conceptos acumulados; 6/50 cumplen resolución y alfa, 0/50 aprobados. Dos resultados de generación que eran maquetas de la web se descartaron del inventario. Entrega ZIP separada con PNG, código de renderizado y QA.csv.

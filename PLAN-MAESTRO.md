@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión web 0.2.1 · lote piloto de producción 01
+Actualización: 14/12/2026 · versión web 0.2.1 · lote piloto de producción 02
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -43,3 +43,11 @@ Actualización: 14/12/2026 · versión web 0.2.1 · lote piloto de producción 0
 - [x] Preparar tres recortes alfa de prueba (Aurelia, Dunaris y Cryon); inspección visual sobre tablero de transparencia.
 - [ ] Regenerar o producir a resolución nativa objetivo y revisar bordes; Ignara necesita tratamiento de la erupción.
 - 4/50 conceptos iniciales; 0/50 planetas aprobados para venta. Los binarios se entregan aparte; no están en GitHub. Sin cambios en los HTML de la web.
+
+## Lote piloto 02 — 7 conceptos adicionales
+
+- [x] Verdantia: PNG generado por IA a 1254 × 1254 con transparencia real; corregir opacidad del disco y conservar original. Resolución objetivo pendiente.
+- [x] Seis gigantes gaseosos: Jovaris, Zephyron, Nimbus Prime, Aetheron, Stormara, Satyrion. Renderizado procedural original a 2048 × 2048, sin reescalado.
+- [x] Comprobar canal alfa, resolución, esquinas transparentes y revisar hoja visual sobre fondos claros/oscuros.
+- [ ] Revisar coherencia artística de los renderizados respecto a los otros mundos; probar integración en juegos y revisar derechos antes de aprobar.
+- Acumulado: 11/50 conceptos, 6/50 candidatos con resolución y transparencia objetivo, 0/50 aprobados para venta. El ZIP del lote y el CSV de QA se entregan aparte; no están en GitHub. Sin cambios en HTML.
