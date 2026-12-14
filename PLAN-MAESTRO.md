@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión 0.2.1 · ampliación de Galactic Worlds a 50 planetas
+Actualización: 14/12/2026 · versión web 0.2.1 · lote piloto de producción 01
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -36,3 +36,10 @@ Actualización: 14/12/2026 · versión 0.2.1 · ampliación de Galactic Worlds a
 
 - Entregar siempre enlace a la vista previa, plan maestro actualizado y ZIP completo del código en GitHub.
 - Mantener la web original NovaRise Games intacta. Los productos siguen en preparación; no hay pagos, licencias concedidas ni descargas comerciales activas.
+
+## Lote piloto 01 — producción gráfica
+
+- [x] Generar cuatro conceptos: Aurelia, Dunaris, Cryon e Ignara (1254 × 1254 px).
+- [x] Preparar tres recortes alfa de prueba (Aurelia, Dunaris y Cryon); inspección visual sobre tablero de transparencia.
+- [ ] Regenerar o producir a resolución nativa objetivo y revisar bordes; Ignara necesita tratamiento de la erupción.
+- 4/50 conceptos iniciales; 0/50 planetas aprobados para venta. Los binarios se entregan aparte; no están en GitHub. Sin cambios en los HTML de la web.

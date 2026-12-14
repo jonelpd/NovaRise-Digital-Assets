@@ -14,7 +14,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Templados y habitables / Temperate and habitable (10)
 
-- [ ] Aurelia
+- [ ] Aurelia — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
 - [ ] Verdantia
 - [ ] Elysara
 - [ ] Thaloria
@@ -27,7 +27,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Helados / Ice worlds (8)
 
-- [ ] Cryon
+- [ ] Cryon — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
 - [ ] Nivara
 - [ ] Frostveil
 - [ ] Glaciera
@@ -38,7 +38,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Desérticos y rocosos / Desert and rocky worlds (8)
 
-- [ ] Dunaris
+- [ ] Dunaris — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
 - [ ] Saharion
 - [ ] Rhyolith
 - [ ] Terrakor
@@ -49,7 +49,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Volcánicos / Volcanic worlds (6)
 
-- [ ] Ignara
+- [ ] Ignara — concepto con fondo; recorte pendiente, 1254 × 1254; no aprobado
 - [ ] Pyroxis
 - [ ] Cinderon
 - [ ] Magmora
@@ -87,3 +87,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 - Silueta completa, transparencia alfa, bordes sin halos, iluminación coherente, textura distintiva, resolución nativa comprobada y revisión de similitudes.
 - Conservar archivos maestros y previsualizaciones; documentar el proceso y los derechos de uso. No publicar ni otorgar licencias hasta verificar cada recurso.
+
+## Registro piloto 01
+
+Cuatro conceptos generados mediante IA. Los tres recortes emplean máscara elíptica manual con canal alfa real; no son los activos finales y no se han reescalado. Ignara conserva la escena original porque el penacho sobresale del disco. 0 de 50 aprobados para venta. ZIP piloto entregado por separado; no alojado en este repositorio.
