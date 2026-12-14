@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión web 0.2.1 · lote piloto de producción 02
+Actualización: 14/12/2026 · versión web 0.2.2 · lote piloto de producción 03
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -51,3 +51,12 @@ Actualización: 14/12/2026 · versión web 0.2.1 · lote piloto de producción 0
 - [x] Comprobar canal alfa, resolución, esquinas transparentes y revisar hoja visual sobre fondos claros/oscuros.
 - [ ] Revisar coherencia artística de los renderizados respecto a los otros mundos; probar integración en juegos y revisar derechos antes de aprobar.
 - Acumulado: 11/50 conceptos, 6/50 candidatos con resolución y transparencia objetivo, 0/50 aprobados para venta. El ZIP del lote y el CSV de QA se entregan aparte; no están en GitHub. Sin cambios en HTML.
+
+## Lote piloto 03 — mundos oceánicos
+
+- [x] Generar seis conceptos: Pelagia, Aqualis, Neridia, Tideon, Abyssara y Ceruleon.
+- [x] Separar los seis PNG, conservar originales, corregir opacidad interior y limpiar componentes aislados; comprobar alfa 0–255 y esquinas transparentes.
+- [x] Revisar hoja de inspección sobre fondo claro y oscuro; generar ZIP con PNG, originales, QA.csv y documentación.
+- [x] Mostrar en las dos versiones de la web el avance conceptual por categoría y diferenciarlo de la aprobación comercial (v0.2.2).
+- [ ] Regenerar los seis oceánicos a resolución objetivo; dos son imágenes individuales y cuatro son recortes de celdas de 512 px. No se han ampliado artificialmente.
+- Acumulado: 17/50 conceptos (34 %), 6/50 candidatos cumplen resolución y alfa, 0/50 aprobados para venta. Los PNG se entregan aparte; no están en GitHub. Próximos lotes: mundos exóticos, habitables y mejora de resolución de los pilotos anteriores.

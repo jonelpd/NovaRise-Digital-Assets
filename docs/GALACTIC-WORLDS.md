@@ -58,12 +58,12 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Oceánicos / Ocean worlds (6)
 
-- [ ] Pelagia
-- [ ] Aqualis
-- [ ] Neridia
-- [ ] Tideon
-- [ ] Abyssara
-- [ ] Ceruleon
+- [ ] Pelagia — concepto oceánico, individual, origen 1312 × 1199, PNG exportado 1161 × 1161 RGBA; resolución objetivo y aprobación pendientes
+- [ ] Aqualis — concepto oceánico, celda 512 × 512, PNG exportado 507 × 507 RGBA; resolución objetivo y aprobación pendientes
+- [ ] Neridia — concepto oceánico, individual, origen 1254 × 1254, PNG exportado 1270 × 1270 RGBA; resolución objetivo y aprobación pendientes
+- [ ] Tideon — concepto oceánico, celda 512 × 512, PNG exportado 515 × 515 RGBA; resolución objetivo y aprobación pendientes
+- [ ] Abyssara — concepto oceánico, celda 512 × 512, PNG exportado 514 × 514 RGBA; resolución objetivo y aprobación pendientes
+- [ ] Ceruleon — concepto oceánico, celda 512 × 512, PNG exportado 515 × 515 RGBA; resolución objetivo y aprobación pendientes
 
 ### Gigantes gaseosos / Gas giants (6)
 
@@ -95,3 +95,7 @@ Cuatro conceptos generados mediante IA. Los tres recortes emplean máscara elíp
 ## Registro piloto 02
 
 7 conceptos nuevos. Verdantia se generó mediante IA con transparencia; se corrigió el alfa del interior y se conserva la imagen original. Seis gigantes gaseosos proceden de un renderizador procedural con texturas de bandas, perturbaciones, tormentas e iluminación de esfera; dos llevan anillos. Los seis tienen 2048 × 2048 nativos, alfa 0–255 y esquinas transparentes. La hoja de inspección visual alterna fondos claros y oscuros; faltan pruebas de integración y revisión comercial. 11/50 conceptos acumulados; 6/50 cumplen resolución y alfa, 0/50 aprobados. Dos resultados de generación que eran maquetas de la web se descartaron del inventario. Entrega ZIP separada con PNG, código de renderizado y QA.csv.
+
+## Registro piloto 03
+
+6 conceptos oceánicos nuevos, con iluminación superior izquierda. Dos imágenes individuales y cuatro recortes de una lámina de 1536 × 1024. Se conservan los maestros y se limpian componentes aislados de alfa, se corrige la opacidad interior y se mantiene el borde suave. Exportaciones cuadradas con margen transparente, sin reescalado (el margen no añade detalle). Los seis PNG tienen alfa 0–255 y esquinas transparentes. Tres láminas alternativas no se cuentan. ZIP entregado por separado: seis PNG, tres maestros, QA.csv, hoja visual y README. 17/50 conceptos, 6/50 candidatos con 2048 nativos y alfa, 0/50 aprobados para venta. Las imágenes oceánicas no alcanzan la resolución objetivo.
