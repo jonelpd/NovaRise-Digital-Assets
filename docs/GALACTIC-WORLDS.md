@@ -160,3 +160,7 @@ Cinco conceptos IA independientes, cinco PNG originales y cinco JPEG UHD ampliad
 ## Registro piloto 11
 
 Cinco nuevos diseños, extraídos de una lámina IA RGBA 1536 × 1024 con transparencia real. Se aíslan los cinco componentes principales de alfa, normalizan los niveles y se conservan siluetas y maestro. Cinco recortes de 501–711 px con margen transparente y cinco ampliaciones Lanczos a 2048 × 2048; no son nativas. QA.csv registra dimensiones, decodificación, alfa 0–255, esquinas transparentes y diez hashes únicos. ZIP íntegro (15 archivos), con script reproducible, maestro, galería y documentación. Inventario conceptual completo: 70/70 (50 planetas, 10 fondos, 5 superficies, 5 lunas/asteroides); 39 candidatos técnicos de planetas; 0/70 aprobados. Se inicia auditoría artística/técnica y comercial; no hay nuevos binarios en GitHub.
+
+## Auditoría inicial · v0.3.1
+
+11 ZIP comprobados, 132 archivos de imagen decodificados, 70 candidatos únicos y ningún duplicado binario exacto. 39/50 planetas con 2048 nativos y transparencia de esquinas. 68 recursos pendientes de revisión y dos retenidos: Ignara (fondo) y Glacial Aurora (posible firma). No aprobados para venta. Consolidado de revisión privado: 70 candidatos, 22 alternativas y cuatro documentos; los originales de los lotes se conservan. Galería web de 70 miniaturas WebP de 296 × 166, algunas de variantes artísticas: `gallery/`. Consulte `docs/AUDITORIA-01.md` para el resumen de QA.

@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · versión web 0.3.0 · lote piloto de producción 11
+Actualización: 15/12/2026 · versión web 0.3.1 · auditoría inicial y galería
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -144,8 +144,17 @@ Actualización: 15/12/2026 · versión web 0.3.0 · lote piloto de producción 1
 
 ## Próxima fase — auditoría y preparación comercial
 
-- [ ] Consolidar los once ZIP de producción en inventario único verificable; seleccionar una variante por recurso, sin contar ampliaciones ni alternativas como recursos adicionales.
+- [x] Consolidar los once ZIP de producción en inventario único verificable; seleccionar una variante por recurso, sin contar ampliaciones ni alternativas como recursos adicionales.
 - [ ] Revisar los 50 planetas: 11 carecen de candidato a 2048 px nativo; los 39 candidatos técnicos aún requieren revisión artística. Revisar también 15 escenarios y 5 lunas/asteroides, distinguiendo resolución original de exportación.
 - [ ] Sustituir Glacial Aurora por una imagen limpia; mejorar diversidad, bordes y coherencia de los recursos antes de aprobación.
-- [ ] Preparar galería de previsualizaciones optimizadas e integración bilingüe; no publicar originales comerciales en repositorio público.
+- [x] Preparar galería de 70 previsualizaciones optimizadas e integración bilingüe; originales comerciales no publicados. Verificación del despliegue web pendiente.
 - [ ] Validar derechos, declaración de IA, licencia, pruebas dentro de juego y muestra gratuita de 5 recursos; preparar ZIP comercial definitivo y publicación en itch.io. Precio previsto 9,99 USD, sin cambios.
+
+## v0.3.1 — auditoría inicial y galería
+
+- [x] Abrir y verificar la integridad de los 11 ZIP originales; decodificar 132 archivos gráficos (incluye maestros, variantes y hojas de contacto), registrar dimensiones, modo, alfa, SHA-256 y tamaño. Cero duplicados binarios exactos; ello no descarta similitudes visuales.
+- [x] Seleccionar un candidato provisional por cada uno de los 70 diseños; conservar 22 variantes alternativas y 4 documentos en ZIP consolidado de 96 archivos, íntegro. Los 11 ZIP originales siguen siendo el archivo maestro de producción; el consolidado no los sustituye.
+- [x] Confirmar 39 planetas con resolución nativa 2048 × 2048 y transparencia de esquinas, 11 sin resolución objetivo nativa; 15 escenarios y 5 lunas/asteroides no alcanzan resolución nativa prevista. 68 diseños pendientes y 2 retenidos (Ignara por fondo y Glacial Aurora por posible firma); 0/70 aprobados comercialmente.
+- [x] Crear galería bilingüe de 70 miniaturas WebP de 296 × 166 (previsualizaciones, algunas de variantes artísticas). Filtros por 10 categorías y estado, búsqueda, ampliación de miniatura y selector de idioma. Pruebas Chromium del prototipo local a 390 px: 70 tarjetas, búsqueda, 2 retenidos, 8 helados, diálogo, idioma, sin desbordamiento ni errores JS.
+- [x] Integrar enlace a `gallery/` en ambas portadas. Solo se publican miniaturas, no archivos comerciales originales. Mantener noindex y ninguna compra activa.
+- [ ] Verificar despliegue y navegación en dispositivo real. Revisar individualmente calidad a tamaño real, coherencia, derechos y licencia; corregir Ignara, Glacial Aurora y recursos con resolución insuficiente. No considerar los 70 diseños comercialmente aprobados.
