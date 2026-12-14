@@ -39,13 +39,13 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 ### Desérticos y rocosos / Desert and rocky worlds (8)
 
 - [ ] Dunaris — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
-- [ ] Saharion
-- [ ] Rhyolith
-- [ ] Terrakor
-- [ ] Aridia
-- [ ] Siroccos
-- [ ] Ochreon
-- [ ] Dusthaven
+- [ ] Saharion — concepto IA recortado sin reescalado (405 × 405 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
+- [ ] Rhyolith — concepto IA recortado sin reescalado (1163 × 1163 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
+- [ ] Terrakor — concepto IA recortado sin reescalado (407 × 407 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
+- [ ] Aridia — concepto IA recortado sin reescalado (408 × 408 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
+- [ ] Siroccos — concepto IA recortado sin reescalado (1025 × 1025 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
+- [ ] Ochreon — concepto IA recortado sin reescalado (431 × 431 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
+- [ ] Dusthaven — concepto IA recortado sin reescalado (430 × 430 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
 
 ### Volcánicos / Volcanic worlds (6)
 
@@ -111,3 +111,7 @@ Ocho mundos habitables nuevos mediante renderizador procedural reproducible (Pyt
 ## Registro piloto 06
 
 Siete mundos helados nuevos mediante renderizador procedural reproducible (Python, NumPy, SciPy y Pillow), con semillas y parámetros distintos para hielo, relieve, fracturas, cráteres, iluminación y color. Los siete PNG tienen 2048 × 2048 nativos, alfa 0–255, centro opaco, esquinas transparentes y hashes distintos. ZIP íntegro; QA.csv, scripts de renderizado y empaquetado y vista previa incluidos. Los mundos muestran similitudes estilísticas y no alcanzan todavía la fidelidad hiperrealista objetivo. Se requiere revisión artística, integración y licencia. 38/50 mundos diseñados, 27/50 candidatos técnicos y 0/50 aprobados. Entrega separada; no se suben binarios al repositorio.
+
+## Registro piloto 07
+
+Siete diseños desérticos y rocosos nuevos, dos variantes por diseño. Se conservan tres maestros IA (una lámina y dos individuales), de los que se extraen siete conceptos de 405–1163 px, sin reescalar; margen y alfa corregido. Siete renderizados procedurales independientes nativos de 2048 × 2048 (Python, NumPy, SciPy, Pillow), con modos de terreno diferenciados. QA.csv registra dimensiones, alfa 0–255, centro opaco, esquinas transparentes y SHA-256 distintos en los catorce PNG. ZIP íntegro (22 archivos), incluye maestros, scripts y comparativa. Los conceptos tienen más detalle artístico pero no alcanzan resolución objetivo; las variantes procedurales son estilizadas y no son equivalentes artísticamente. Revisión e integración comercial pendientes. 45/50 mundos diseñados, 34/50 candidatos técnicos y 0/50 aprobados. Entrega ZIP separada; no se suben binarios al repositorio.

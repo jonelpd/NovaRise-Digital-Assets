@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión web 0.2.5 · lote piloto de producción 06
+Actualización: 14/12/2026 · versión web 0.2.6 · lote piloto de producción 07
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -89,3 +89,13 @@ Actualización: 14/12/2026 · versión web 0.2.5 · lote piloto de producción 0
 - [x] Actualizar diario bilingüe v0.2.5: 38/50 diseños (76 %), 27 candidatos técnicos y 0 aprobados.
 - [ ] Mejorar la diferenciación visual, iluminación y fidelidad hiperrealista de los candidatos; Cryon sigue pendiente de resolución nativa objetivo. Pruebas dentro de videojuegos y revisión comercial pendientes.
 - Acumulado: 38/50 mundos distintos diseñados; 27/50 candidatos cumplen dimensiones y alfa básicos; 0/50 aprobados para venta. ZIP, QA y código reproducible se entregan aparte; los PNG no están en GitHub. Próximos lotes: 7 desérticos/rocosos y 5 volcánicos pendientes.
+
+## Lote piloto 07 — mundos desérticos y rocosos
+
+- [x] Producir siete diseños: Saharion, Rhyolith, Terrakor, Aridia, Siroccos, Ochreon y Dusthaven. Cada uno tiene un concepto artístico IA y una alternativa procedural independiente.
+- [x] Separar cinco conceptos de una lámina IA 1536 × 1024 y dos de imágenes individuales; limpiar alfa y conservar los tres maestros, sin reescalado. Exportaciones de 405–1163 px con margen transparente.
+- [x] Renderizar siete candidatos individuales nativos 2048 × 2048 RGBA, con semillas y algoritmos de relieve, dunas, cráteres, cañones, salinas, polvo y minerales diferenciados.
+- [x] Verificar los catorce PNG de los siete diseños: alfa 0–255, centro opaco, cuatro esquinas transparentes y SHA-256 distintos. Comprobar integridad del ZIP y revisar hoja comparativa.
+- [x] Actualizar diario bilingüe v0.2.6: 45/50 diseños (90 %), 34 candidatos técnicos y 0 aprobados.
+- [ ] Regenerar arte conceptual con mayor resolución nativa; los renderizados técnicos son más estilizados y no reproducen la calidad artística de los conceptos. Revisar coherencia, bordes, integración en juego y licencia antes de aprobar. Dunaris sigue pendiente de resolución nativa objetivo.
+- Acumulado: 45/50 mundos distintos; 34/50 candidatos cumplen dimensiones y alfa básicos; 0/50 aprobados para venta. Cada par de variantes cuenta como un planeta. ZIP, QA, maestros y código reproducible se entregan aparte; los PNG no están en GitHub. Próxima producción: 5 mundos volcánicos; después revisión artística/técnica y recursos complementarios.
