@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión web 0.2.2 · lote piloto de producción 03
+Actualización: 14/12/2026 · versión web 0.2.3 · lote piloto de producción 04
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -60,3 +60,13 @@ Actualización: 14/12/2026 · versión web 0.2.2 · lote piloto de producción 0
 - [x] Mostrar en las dos versiones de la web el avance conceptual por categoría y diferenciarlo de la aprobación comercial (v0.2.2).
 - [ ] Regenerar los seis oceánicos a resolución objetivo; dos son imágenes individuales y cuatro son recortes de celdas de 512 px. No se han ampliado artificialmente.
 - Acumulado: 17/50 conceptos (34 %), 6/50 candidatos cumplen resolución y alfa, 0/50 aprobados para venta. Los PNG se entregan aparte; no están en GitHub. Próximos lotes: mundos exóticos, habitables y mejora de resolución de los pilotos anteriores.
+
+## Lote piloto 04 — mundos exóticos
+
+- [x] Generar seis conceptos visuales distintos: Prismara, Amethystis, Enigma Prime, Obsidion, Neonara y Xenolith.
+- [x] Separar los seis conceptos de una lámina IA 1536 × 1024, corregir opacidad interior y conservar maestro; PNG de 516–518 px con margen transparente, sin ampliación.
+- [x] Crear seis alternativas procedurales individuales nativas de 2048 × 2048 RGBA, con texturas minerales, relieve, emisión y luz superior izquierda; incluir código reproducible.
+- [x] Verificar los doce PNG (alfa 0–255, centro opaco, esquinas transparentes, SHA-256), integridad del ZIP y comparación visual.
+- [x] Actualizar diario bilingüe v0.2.3 con 23/50 conceptos (46 %), 12 candidatos técnicos y 0 aprobados.
+- [ ] Mejorar la fidelidad hiperrealista de los candidatos procedurales; no reproducen exactamente el arte conceptual. Validar integración, consistencia y licencia.
+- Acumulado: 23/50 mundos distintos, 12/50 candidatos cumplen resolución y alfa, 0/50 aprobados para venta. Las dos variantes de cada exótico cuentan como un planeta. ZIP y hoja comparativa entregados por separado; los binarios no están alojados en GitHub. Próximos lotes: habitables, helados, rocosos y volcánicos pendientes; revisión de resolución de los pilotos anteriores.

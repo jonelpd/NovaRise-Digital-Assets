@@ -76,12 +76,12 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Exóticos / Exotic worlds (6)
 
-- [ ] Prismara
-- [ ] Amethystis
-- [ ] Enigma Prime
-- [ ] Obsidion
-- [ ] Neonara
-- [ ] Xenolith
+- [ ] Prismara — concepto IA recortado sin reescalado + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, fidelidad artística y aprobación comercial pendientes
+- [ ] Amethystis — concepto IA recortado sin reescalado + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, fidelidad artística y aprobación comercial pendientes
+- [ ] Enigma Prime — concepto IA recortado sin reescalado + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, fidelidad artística y aprobación comercial pendientes
+- [ ] Obsidion — concepto IA recortado sin reescalado + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, fidelidad artística y aprobación comercial pendientes
+- [ ] Neonara — concepto IA recortado sin reescalado + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, fidelidad artística y aprobación comercial pendientes
+- [ ] Xenolith — concepto IA recortado sin reescalado + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, fidelidad artística y aprobación comercial pendientes
 
 ## Control de calidad por planeta
 
@@ -99,3 +99,7 @@ Cuatro conceptos generados mediante IA. Los tres recortes emplean máscara elíp
 ## Registro piloto 03
 
 6 conceptos oceánicos nuevos, con iluminación superior izquierda. Dos imágenes individuales y cuatro recortes de una lámina de 1536 × 1024. Se conservan los maestros y se limpian componentes aislados de alfa, se corrige la opacidad interior y se mantiene el borde suave. Exportaciones cuadradas con margen transparente, sin reescalado (el margen no añade detalle). Los seis PNG tienen alfa 0–255 y esquinas transparentes. Tres láminas alternativas no se cuentan. ZIP entregado por separado: seis PNG, tres maestros, QA.csv, hoja visual y README. 17/50 conceptos, 6/50 candidatos con 2048 nativos y alfa, 0/50 aprobados para venta. Las imágenes oceánicas no alcanzan la resolución objetivo.
+
+## Registro piloto 04
+
+Seis nuevos mundos exóticos (23/50 acumulados). Cada mundo tiene dos variantes: concepto IA extraído de una lámina 1536 × 1024, exportado a 516–518 px con margen y alfa corregido; y renderizado procedural independiente nativo 2048 × 2048 con material, relieve y emisión diferenciados. Se conservan maestro, código Python reproducible y QA.csv con dimensiones, alfa, esquinas, centro opaco y SHA-256. Los doce PNG superan estas comprobaciones básicas y el ZIP es íntegro; la hoja comparativa muestra diferencias estéticas importantes, pues la versión procedural es más estilizada. Los conceptos no cumplen resolución objetivo. Los seis candidatos nuevos sí cumplen resolución y transparencia, sin reescalado; 12/50 técnicos acumulados y 0/50 aprobados para venta. ZIP entregado aparte; no hay nuevos binarios en GitHub.
