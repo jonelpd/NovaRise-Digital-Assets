@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · versión web 0.3.1 · auditoría inicial y galería
+Actualización: 15/12/2026 · versión web 0.3.2 · correcciones 01
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -146,7 +146,8 @@ Actualización: 15/12/2026 · versión web 0.3.1 · auditoría inicial y galerí
 
 - [x] Consolidar los once ZIP de producción en inventario único verificable; seleccionar una variante por recurso, sin contar ampliaciones ni alternativas como recursos adicionales.
 - [ ] Revisar los 50 planetas: 11 carecen de candidato a 2048 px nativo; los 39 candidatos técnicos aún requieren revisión artística. Revisar también 15 escenarios y 5 lunas/asteroides, distinguiendo resolución original de exportación.
-- [ ] Sustituir Glacial Aurora por una imagen limpia; mejorar diversidad, bordes y coherencia de los recursos antes de aprobación.
+- [x] Sustituir Glacial Aurora y preparar recorte transparente de Ignara (v0.3.2).
+- [ ] Mejorar diversidad, bordes y coherencia de los recursos antes de aprobación.
 - [x] Preparar galería de 70 previsualizaciones optimizadas e integración bilingüe; originales comerciales no publicados. Verificación del despliegue web pendiente.
 - [ ] Validar derechos, declaración de IA, licencia, pruebas dentro de juego y muestra gratuita de 5 recursos; preparar ZIP comercial definitivo y publicación en itch.io. Precio previsto 9,99 USD, sin cambios.
 
@@ -158,3 +159,11 @@ Actualización: 15/12/2026 · versión web 0.3.1 · auditoría inicial y galerí
 - [x] Crear galería bilingüe de 70 miniaturas WebP de 296 × 166 (previsualizaciones, algunas de variantes artísticas). Filtros por 10 categorías y estado, búsqueda, ampliación de miniatura y selector de idioma. Pruebas Chromium del prototipo local a 390 px: 70 tarjetas, búsqueda, 2 retenidos, 8 helados, diálogo, idioma, sin desbordamiento ni errores JS.
 - [x] Integrar enlace a `gallery/` en ambas portadas. Solo se publican miniaturas, no archivos comerciales originales. Mantener noindex y ninguna compra activa.
 - [ ] Verificar despliegue y navegación en dispositivo real. Revisar individualmente calidad a tamaño real, coherencia, derechos y licencia; corregir Ignara, Glacial Aurora y recursos con resolución insuficiente. No considerar los 70 diseños comercialmente aprobados.
+
+## v0.3.2 — correcciones 01
+
+- [x] Tratar los dos defectos específicos: recorte alfa de Ignara y nueva Glacial Aurora sin firma aparente.
+- [x] Conservar los originales históricos, generar QA de correcciones e inventario con 70 candidatos únicos, 70 pendientes y 0 aprobados; ZIP consolidado íntegro de 103 archivos, ZIP de correcciones de 10 archivos.
+- [x] Actualizar miniaturas de ambos recursos y estados de revisión en galería y portadas bilingües. Solo miniaturas de baja resolución; originales privados.
+- [ ] Revisar bordes de Ignara, alcanzar resolución nativa objetivo en 11 planetas, 15 escenarios y 5 lunas/asteroides. 39 candidatos técnicos de planetas, sin cambios.
+- [ ] Revisar despliegue, calidad artística, pruebas en juego, derechos/licencia y muestra gratuita. Sin venta activa.

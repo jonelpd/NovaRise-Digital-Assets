@@ -164,3 +164,9 @@ Cinco nuevos diseños, extraídos de una lámina IA RGBA 1536 × 1024 con transp
 ## Auditoría inicial · v0.3.1
 
 11 ZIP comprobados, 132 archivos de imagen decodificados, 70 candidatos únicos y ningún duplicado binario exacto. 39/50 planetas con 2048 nativos y transparencia de esquinas. 68 recursos pendientes de revisión y dos retenidos: Ignara (fondo) y Glacial Aurora (posible firma). No aprobados para venta. Consolidado de revisión privado: 70 candidatos, 22 alternativas y cuatro documentos; los originales de los lotes se conservan. Galería web de 70 miniaturas WebP de 296 × 166, algunas de variantes artísticas: `gallery/`. Consulte `docs/AUDITORIA-01.md` para el resumen de QA.
+
+## Correcciones 01 — v0.3.2 (prevalece sobre estados históricos)
+
+- GW029 Ignara: candidato nuevo RGBA 1254 × 1254, máscara elíptica del original, alfa real, pendiente de revisión fina de borde y resolución nativa; original completo conservado en archivo histórico privado.
+- GW062 Glacial Aurora: reemplazo IA 1672 × 941 RGB sin firma aparente, exportación UHD ampliada, revisión pendiente. Imagen anterior conservada en histórico privado.
+- 70 candidatos únicos, 70 pendientes de revisión y 0 aprobados. Se mantienen los 39 candidatos técnicos a 2048 px nativos. Los dos bloqueos concretos han sido tratados, no equivale a aprobación de calidad. Véase `docs/AUDITORIA-02.md`.

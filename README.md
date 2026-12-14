@@ -47,3 +47,6 @@ Inventario conceptual completo: 70/70 diseños; 39 planetas con requisitos técn
 
 ## v0.3.1
 Auditoría inicial: 11 ZIP, 132 archivos gráficos, 70 diseños, cero duplicados binarios exactos; 68 pendientes, 2 retenidos y 0 aprobados comercialmente. Galería bilingüe con 70 miniaturas WebP, búsqueda, filtros y diálogo: `gallery/index.html`. Solo previsualizaciones; originales privados y ZIP consolidado entregado aparte. Vista previa sin indexación ni compra.
+
+## v0.3.2
+Correcciones de Ignara y Glacial Aurora; miniaturas y estado de galería actualizados. 70 candidatos en revisión, 0 aprobados. ZIP consolidado y archivos de corrección entregados por separado. Sin indexación, compra ni cambios en NovaRise Games.
