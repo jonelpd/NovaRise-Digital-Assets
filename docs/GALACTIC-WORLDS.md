@@ -148,3 +148,15 @@ Cinco nuevos mundos volcánicos completan el inventario de 50 diseños. Una lám
 ## Registro piloto 10
 
 Cinco conceptos IA independientes, cinco PNG originales y cinco JPEG UHD ampliados con Lanczos (no 4K nativos). Escenas completas RGB, sin necesidad de transparencia. Diez archivos decodificados y verificados con dimensiones y hashes SHA-256 únicos; ZIP íntegro de 13 archivos con QA.csv, galería y documentación. PS02 Glacial Aurora presenta un elemento parecido a firma en esquina inferior derecha y queda retenido hasta sustituirlo. Una infografía generada en el intento de sustitución se descartó y no está incluida. Acumulado: 65/70 conceptos (92,9 %), 39 candidatos técnicos de planetas, ningún recurso aprobado comercialmente. Los cinco recursos finales serán lunas y asteroides. ZIP separado, no alojado en GitHub.
+
+## Inventario de lunas y asteroides / Moons and asteroids (5)
+
+- [ ] MA01 Selene Rock — luna rocosa craterizada; recorte IA 502 × 502 RGBA sin reescalado (incluye margen), exportación 2048 × 2048 ampliada; resolución nativa y aprobación comercial pendientes
+- [ ] MA02 Cryos Moon — luna helada con fracturas azules; recorte IA 506 × 506 RGBA sin reescalado (incluye margen), exportación 2048 × 2048 ampliada; resolución nativa y aprobación comercial pendientes
+- [ ] MA03 Ember Moon — luna volcánica con fisuras incandescentes; recorte IA 501 × 501 RGBA sin reescalado (incluye margen), exportación 2048 × 2048 ampliada; resolución nativa y aprobación comercial pendientes
+- [ ] MA04 Ferrum Asteroid — asteroide metálico de silueta irregular; recorte IA 685 × 685 RGBA sin reescalado (incluye margen), exportación 2048 × 2048 ampliada; resolución nativa y aprobación comercial pendientes
+- [ ] MA05 Azurite Asteroid — asteroide con cristales azules; recorte IA 711 × 711 RGBA sin reescalado (incluye margen), exportación 2048 × 2048 ampliada; resolución nativa y aprobación comercial pendientes
+
+## Registro piloto 11
+
+Cinco nuevos diseños, extraídos de una lámina IA RGBA 1536 × 1024 con transparencia real. Se aíslan los cinco componentes principales de alfa, normalizan los niveles y se conservan siluetas y maestro. Cinco recortes de 501–711 px con margen transparente y cinco ampliaciones Lanczos a 2048 × 2048; no son nativas. QA.csv registra dimensiones, decodificación, alfa 0–255, esquinas transparentes y diez hashes únicos. ZIP íntegro (15 archivos), con script reproducible, maestro, galería y documentación. Inventario conceptual completo: 70/70 (50 planetas, 10 fondos, 5 superficies, 5 lunas/asteroides); 39 candidatos técnicos de planetas; 0/70 aprobados. Se inicia auditoría artística/técnica y comercial; no hay nuevos binarios en GitHub.

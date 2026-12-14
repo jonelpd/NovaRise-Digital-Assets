@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · versión web 0.2.9 · lote piloto de producción 10
+Actualización: 15/12/2026 · versión web 0.3.0 · lote piloto de producción 11
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -129,5 +129,23 @@ Actualización: 15/12/2026 · versión web 0.2.9 · lote piloto de producción 1
 - [x] Verificar decodificación, dimensiones, modo RGB y diez SHA-256 distintos. ZIP íntegro (13 archivos), con galería, QA.csv y README.
 - [x] Actualizar web bilingüe a v0.2.9 con 65/70 conceptos (92,9 %): 50 planetas, 10 fondos y 5 superficies.
 - [ ] Sustituir Glacial Aurora por una escena sin posible firma o texto visible en la esquina inferior derecha. El intento adicional generó una infografía no apta, descartada. Los cinco diseños siguen en revisión y no están autorizados para venta.
-- [ ] Producir cinco lunas y asteroides (3 lunas y 2 asteroides propuestos); completar revisión artística/técnica, derechos, licencia y muestra gratuita de 5 recursos antes de publicar.
+- [x] Producir cinco conceptos de lunas y asteroides (3 lunas y 2 asteroides; lote 11).
+- [ ] Completar revisión artística/técnica, derechos, licencia y muestra gratuita de 5 recursos antes de publicar.
 - Los gráficos se entregan por separado y no están alojados en GitHub. Se mantienen los 39 candidatos técnicos de planetas y 0 recursos aprobados comercialmente. NovaRise Games no se modifica.
+
+## Lote piloto 11 — lunas y asteroides; cierre de inventario conceptual
+
+- [x] Generar una lámina IA RGBA de 1536 × 1024 con cinco objetos diferenciados: Selene Rock, Cryos Moon, Ember Moon, Ferrum Asteroid y Azurite Asteroid.
+- [x] Extraer cinco PNG cuadrados mediante componentes conectados del alfa existente, respetando las siluetas irregulares; normalizar alfa y conservar maestro. Recortes sin reescalado de 501–711 px (incluido margen transparente).
+- [x] Exportar cinco PNG RGBA de 2048 × 2048 mediante Lanczos; son ampliaciones, no 2048 px nativos. No se contabilizan como candidatos de resolución nativa.
+- [x] Verificar decodificación, dimensiones, alfa 0–255, cuatro esquinas transparentes y diez hashes distintos; revisar galería sobre fondos claros/oscuros. ZIP íntegro de 15 archivos, con maestro, recortes, exportaciones, QA.csv, script y documentación.
+- [x] Actualizar web bilingüe a v0.3.0: 70/70 diseños (100 % conceptual), 39 candidatos técnicos de planetas, 0/70 aprobados para venta.
+- Los gráficos se entregan por separado y no se alojan en GitHub. NovaRise Games no se modifica.
+
+## Próxima fase — auditoría y preparación comercial
+
+- [ ] Consolidar los once ZIP de producción en inventario único verificable; seleccionar una variante por recurso, sin contar ampliaciones ni alternativas como recursos adicionales.
+- [ ] Revisar los 50 planetas: 11 carecen de candidato a 2048 px nativo; los 39 candidatos técnicos aún requieren revisión artística. Revisar también 15 escenarios y 5 lunas/asteroides, distinguiendo resolución original de exportación.
+- [ ] Sustituir Glacial Aurora por una imagen limpia; mejorar diversidad, bordes y coherencia de los recursos antes de aprobación.
+- [ ] Preparar galería de previsualizaciones optimizadas e integración bilingüe; no publicar originales comerciales en repositorio público.
+- [ ] Validar derechos, declaración de IA, licencia, pruebas dentro de juego y muestra gratuita de 5 recursos; preparar ZIP comercial definitivo y publicación en itch.io. Precio previsto 9,99 USD, sin cambios.
