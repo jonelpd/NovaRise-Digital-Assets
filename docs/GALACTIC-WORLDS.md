@@ -50,11 +50,11 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 ### Volcánicos / Volcanic worlds (6)
 
 - [ ] Ignara — concepto con fondo; recorte pendiente, 1254 × 1254; no aprobado
-- [ ] Pyroxis
-- [ ] Cinderon
-- [ ] Magmora
-- [ ] Vulcaris
-- [ ] Emberfall
+- [ ] Pyroxis — concepto IA con máscara elíptica sin reescalado (484 × 484 RGBA) + alternativa procedural nativa 2048 × 2048 RGBA; QA técnico básico correcto, mejora artística y aprobación comercial pendientes
+- [ ] Cinderon — concepto IA con máscara elíptica sin reescalado (486 × 486 RGBA) + alternativa procedural nativa 2048 × 2048 RGBA; QA técnico básico correcto, mejora artística y aprobación comercial pendientes
+- [ ] Magmora — concepto IA con máscara elíptica sin reescalado (488 × 488 RGBA) + alternativa procedural nativa 2048 × 2048 RGBA; QA técnico básico correcto, mejora artística y aprobación comercial pendientes
+- [ ] Vulcaris — concepto IA con máscara elíptica sin reescalado (502 × 502 RGBA) + alternativa procedural nativa 2048 × 2048 RGBA; QA técnico básico correcto, mejora artística y aprobación comercial pendientes
+- [ ] Emberfall — concepto IA con máscara elíptica sin reescalado (500 × 500 RGBA) + alternativa procedural nativa 2048 × 2048 RGBA; QA técnico básico correcto, mejora artística y aprobación comercial pendientes
 
 ### Oceánicos / Ocean worlds (6)
 
@@ -115,3 +115,7 @@ Siete mundos helados nuevos mediante renderizador procedural reproducible (Pytho
 ## Registro piloto 07
 
 Siete diseños desérticos y rocosos nuevos, dos variantes por diseño. Se conservan tres maestros IA (una lámina y dos individuales), de los que se extraen siete conceptos de 405–1163 px, sin reescalar; margen y alfa corregido. Siete renderizados procedurales independientes nativos de 2048 × 2048 (Python, NumPy, SciPy, Pillow), con modos de terreno diferenciados. QA.csv registra dimensiones, alfa 0–255, centro opaco, esquinas transparentes y SHA-256 distintos en los catorce PNG. ZIP íntegro (22 archivos), incluye maestros, scripts y comparativa. Los conceptos tienen más detalle artístico pero no alcanzan resolución objetivo; las variantes procedurales son estilizadas y no son equivalentes artísticamente. Revisión e integración comercial pendientes. 45/50 mundos diseñados, 34/50 candidatos técnicos y 0/50 aprobados. Entrega ZIP separada; no se suben binarios al repositorio.
+
+## Registro piloto 08
+
+Cinco nuevos mundos volcánicos completan el inventario de 50 diseños. Una lámina IA 1536 × 1024 se conserva como maestro; cinco conceptos recortados mediante máscaras elípticas manuales se exportan a 484–502 px sin reescalar. Cinco alternativas procedurales independientes de 2048 × 2048 nativos (Python, NumPy, SciPy, Pillow) con emisión, relieve, calderas y fracturas. Diez PNG: alfa 0–255, centro opaco, esquinas transparentes y hashes distintos; ZIP íntegro con 15 archivos. Comparativa visual confirma una diferencia artística notable: los candidatos procedurales son estilizados y requieren refinamiento. No equivalen a los conceptos hiperrealistas. 50/50 diseños, 39/50 candidatos técnicos y 0/50 aprobados para venta. 50/70 recursos conceptuales totales; 20 complementarios pendientes. ZIP entregado aparte; sin binarios nuevos en GitHub.

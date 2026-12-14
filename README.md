@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.2.6
+# NovaRise Digital Assets · prototipo 0.2.7
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -32,3 +32,6 @@ Diario bilingüe actualizado: 38/50 diseños, 27 candidatos técnicos y 0 aproba
 
 ## v0.2.6
 Diario bilingüe actualizado: 45/50 diseños, 34 candidatos técnicos y 0 aprobados para venta. Lote 07: siete mundos desérticos y rocosos con conceptos IA y alternativas procedurales nativas de 2048 px. Entrega aparte de PNG, maestros, código reproducible y QA; no se incluyen los binarios en GitHub. Continúa la vista previa sin indexación ni compra.
+
+## v0.2.7
+Diario bilingüe: 50/50 diseños de planetas, 39 candidatos técnicos y 0 aprobados para venta. Lote 08: cinco mundos volcánicos con conceptos IA y renderizados procedurales nativos de 2048 px. 50/70 diseños del paquete completo; 20 recursos complementarios pendientes. ZIP gráfico entregado aparte, no incluido en GitHub. Vista previa sin indexación ni compra.

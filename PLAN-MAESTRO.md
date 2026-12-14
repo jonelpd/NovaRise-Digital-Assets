@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión web 0.2.6 · lote piloto de producción 07
+Actualización: 14/12/2026 · versión web 0.2.7 · lote piloto de producción 08
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -99,3 +99,14 @@ Actualización: 14/12/2026 · versión web 0.2.6 · lote piloto de producción 0
 - [x] Actualizar diario bilingüe v0.2.6: 45/50 diseños (90 %), 34 candidatos técnicos y 0 aprobados.
 - [ ] Regenerar arte conceptual con mayor resolución nativa; los renderizados técnicos son más estilizados y no reproducen la calidad artística de los conceptos. Revisar coherencia, bordes, integración en juego y licencia antes de aprobar. Dunaris sigue pendiente de resolución nativa objetivo.
 - Acumulado: 45/50 mundos distintos; 34/50 candidatos cumplen dimensiones y alfa básicos; 0/50 aprobados para venta. Cada par de variantes cuenta como un planeta. ZIP, QA, maestros y código reproducible se entregan aparte; los PNG no están en GitHub. Próxima producción: 5 mundos volcánicos; después revisión artística/técnica y recursos complementarios.
+
+## Lote piloto 08 — mundos volcánicos; inventario conceptual completo
+
+- [x] Producir cinco nuevos diseños: Pyroxis, Cinderon, Magmora, Vulcaris y Emberfall.
+- [x] Extraer cinco conceptos IA de una lámina 1536 × 1024 mediante máscaras elípticas manuales; exportaciones 484–502 px sin reescalado. Conservar maestro. Los bordes pueden perder detalle.
+- [x] Renderizar cinco alternativas independientes nativas 2048 × 2048 RGBA; código reproducible con semillas, relieve, fracturas, calderas y emisión.
+- [x] Verificar diez PNG: dimensiones, alfa 0–255, centro opaco, esquinas transparentes y SHA-256 distintos; ZIP íntegro (15 archivos). Revisar comparativa visual.
+- [x] Actualizar diario bilingüe v0.2.7: 50/50 diseños de planetas (100 %), 39 candidatos técnicos y 0 aprobados.
+- [ ] Mejorar la calidad de las alternativas procedurales, que tienen aspecto estilizado, iluminación plana en algunos casos y no igualan el detalle de los conceptos. Regenerar conceptos a resolución objetivo; Ignara y otros diez mundos carecen de candidato a 2048 px. Validar en juegos y revisar derechos/licencia.
+- [ ] Producir 10 fondos espaciales, 5 superficies planetarias y 5 lunas/asteroides. Completar inventario de 70 recursos y revisión artística/técnica antes de publicar.
+- Acumulado: 50/50 diseños de planetas y 50/70 recursos conceptuales (71,4 %); 39/50 planetas cumplen dimensiones y alfa básicos; 0/50 aprobados para venta. Los binarios se entregan aparte; no están alojados en GitHub. Próxima producción: fondos espaciales.
