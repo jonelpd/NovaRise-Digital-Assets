@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión web 0.2.3 · lote piloto de producción 04
+Actualización: 14/12/2026 · versión web 0.2.4 · lote piloto de producción 05
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -70,3 +70,13 @@ Actualización: 14/12/2026 · versión web 0.2.3 · lote piloto de producción 0
 - [x] Actualizar diario bilingüe v0.2.3 con 23/50 conceptos (46 %), 12 candidatos técnicos y 0 aprobados.
 - [ ] Mejorar la fidelidad hiperrealista de los candidatos procedurales; no reproducen exactamente el arte conceptual. Validar integración, consistencia y licencia.
 - Acumulado: 23/50 mundos distintos, 12/50 candidatos cumplen resolución y alfa, 0/50 aprobados para venta. Las dos variantes de cada exótico cuentan como un planeta. ZIP y hoja comparativa entregados por separado; los binarios no están alojados en GitHub. Próximos lotes: habitables, helados, rocosos y volcánicos pendientes; revisión de resolución de los pilotos anteriores.
+
+## Lote piloto 05 — mundos habitables
+
+- [x] Producir ocho candidatos procedurales individuales nativos 2048 × 2048 RGBA: Elysara, Thaloria, Aurora, Sylvara, Edenis, Novaterra, Luminara y Viridia.
+- [x] Variar geografía, proporción tierra/mar, vegetación, hielo y nubosidad mediante parámetros y semillas reproducibles.
+- [x] Verificar los ocho PNG: dimensiones, alfa 0–255, centro opaco, cuatro esquinas transparentes y SHA-256 distintos. Comprobar integridad del ZIP y revisar galería sobre fondos alternos claros/oscuros.
+- [x] Actualizar diario bilingüe v0.2.4: 31/50 diseños (62 %), 20 candidatos técnicos y 0 aprobados.
+- [ ] Mejorar fidelidad hiperrealista, variedad de relieve/nubes y revisar bordes; probar en videojuegos y validar derechos/licencia. Aurelia y Verdantia todavía necesitan resolución nativa objetivo.
+- Un resultado IA fue un cartel promocional y no un conjunto de PNG independientes: excluido de la producción y de la web; sus afirmaciones comerciales no están verificadas.
+- Acumulado: 31/50 mundos distintos, 20/50 candidatos cumplen dimensiones y alfa básicos; 0/50 aprobados para venta. ZIP, QA y código reproducible entregados aparte; PNG no alojados en GitHub. Próximos lotes: 7 helados, 7 desérticos/rocosos y 5 volcánicos pendientes.

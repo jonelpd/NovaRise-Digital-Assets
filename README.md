@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.2.3
+# NovaRise Digital Assets · prototipo 0.2.4
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -23,3 +23,6 @@ Diario de desarrollo bilingüe con avance por categoría: 17/50 conceptos y 6 ca
 
 ## v0.2.3
 Diario bilingüe actualizado: 23/50 conceptos, 12 candidatos técnicos y 0 aprobados para venta. Lote 04: seis exóticos con conceptos IA y alternativas procedurales de 2048 px, entregados aparte con código y QA. Los PNG no están incluidos en el repositorio. Continúa la vista previa sin indexación ni compra.
+
+## v0.2.4
+Diario bilingüe actualizado: 31/50 diseños, 20 candidatos técnicos y 0 aprobados para venta. Lote 05: ocho habitables procedurales a 2048 px nativos, entregados aparte con código reproducible y QA. Los PNG no están incluidos en el repositorio. Continúa la vista previa sin indexación ni compra.

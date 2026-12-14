@@ -16,14 +16,14 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 - [ ] Aurelia — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
 - [ ] Verdantia — PNG generado con alfa real, 1254 × 1254; opacidad corregida; resolución objetivo pendiente
-- [ ] Elysara
-- [ ] Thaloria
-- [ ] Aurora
-- [ ] Sylvara
-- [ ] Edenis
-- [ ] Novaterra
-- [ ] Luminara
-- [ ] Viridia
+- [ ] Elysara — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Thaloria — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Aurora — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Sylvara — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Edenis — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Novaterra — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Luminara — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Viridia — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
 
 ### Helados / Ice worlds (8)
 
@@ -103,3 +103,7 @@ Cuatro conceptos generados mediante IA. Los tres recortes emplean máscara elíp
 ## Registro piloto 04
 
 Seis nuevos mundos exóticos (23/50 acumulados). Cada mundo tiene dos variantes: concepto IA extraído de una lámina 1536 × 1024, exportado a 516–518 px con margen y alfa corregido; y renderizado procedural independiente nativo 2048 × 2048 con material, relieve y emisión diferenciados. Se conservan maestro, código Python reproducible y QA.csv con dimensiones, alfa, esquinas, centro opaco y SHA-256. Los doce PNG superan estas comprobaciones básicas y el ZIP es íntegro; la hoja comparativa muestra diferencias estéticas importantes, pues la versión procedural es más estilizada. Los conceptos no cumplen resolución objetivo. Los seis candidatos nuevos sí cumplen resolución y transparencia, sin reescalado; 12/50 técnicos acumulados y 0/50 aprobados para venta. ZIP entregado aparte; no hay nuevos binarios en GitHub.
+
+## Registro piloto 05
+
+Ocho mundos habitables nuevos mediante renderizador procedural reproducible (Python, NumPy, SciPy y Pillow); semillas y parámetros independientes de terreno, océanos, vegetación, hielo y nubosidad. Los ocho PNG tienen 2048 × 2048 nativos, alfa 0–255, centro opaco, esquinas transparentes y hashes distintos. ZIP íntegro, QA.csv y vista previa sobre fondos alternos incluidos. Arte más estilizado que el objetivo hiperrealista: requiere revisión artística, bordes, integración y licencia. El cartel IA obtenido se descarta como recurso comercial y no se incluye en el ZIP. 31/50 mundos diseñados, 20/50 candidatos técnicos y 0/50 aprobados. Entrega separada; no se suben binarios al repositorio.
