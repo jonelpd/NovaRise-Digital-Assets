@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión web 0.2.8 · lote piloto de producción 09
+Actualización: 15/12/2026 · versión web 0.2.9 · lote piloto de producción 10
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -121,3 +121,13 @@ Actualización: 14/12/2026 · versión web 0.2.8 · lote piloto de producción 0
 - [ ] Mejorar diversidad entre las tres familias visuales y alcanzar resolución objetivo nativa para los fondos; verificar derechos, integración y calidad artística antes de vender. Los fondos no tienen transparencia porque son escenarios completos.
 - [ ] Producir 5 superficies planetarias y 5 lunas/asteroides; revisión final de los 70 recursos.
 - El lote de imágenes se entrega por separado; los binarios no están alojados en GitHub. Web original de NovaRise Games intacta.
+
+## Lote piloto 10 — superficies planetarias
+
+- [x] Generar cinco escenas panorámicas IA independientes: Verdant Coast, Glacial Aurora, Twin Sun Canyon, Magma Basin y Crystal Valley.
+- [x] Conservar los cinco PNG RGB originales de 1672 × 941; exportar cinco JPEG UHD de 3840 × 2160 mediante Lanczos, con ajuste mínimo al formato. No son 4K nativos.
+- [x] Verificar decodificación, dimensiones, modo RGB y diez SHA-256 distintos. ZIP íntegro (13 archivos), con galería, QA.csv y README.
+- [x] Actualizar web bilingüe a v0.2.9 con 65/70 conceptos (92,9 %): 50 planetas, 10 fondos y 5 superficies.
+- [ ] Sustituir Glacial Aurora por una escena sin posible firma o texto visible en la esquina inferior derecha. El intento adicional generó una infografía no apta, descartada. Los cinco diseños siguen en revisión y no están autorizados para venta.
+- [ ] Producir cinco lunas y asteroides (3 lunas y 2 asteroides propuestos); completar revisión artística/técnica, derechos, licencia y muestra gratuita de 5 recursos antes de publicar.
+- Los gráficos se entregan por separado y no están alojados en GitHub. Se mantienen los 39 candidatos técnicos de planetas y 0 recursos aprobados comercialmente. NovaRise Games no se modifica.

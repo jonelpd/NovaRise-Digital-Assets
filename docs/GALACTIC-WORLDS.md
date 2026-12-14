@@ -136,3 +136,15 @@ Cinco nuevos mundos volcánicos completan el inventario de 50 diseños. Una lám
 ## Registro piloto 09
 
 10 fondos nuevos y un extra opcional Dark Star Atlas (PNG procedural nativo 3840 × 2160). El extra no se suma al objetivo de 70. Los fondos IA originales son 1672 × 941; las exportaciones UHD se han ampliado mediante Lanczos, con recorte mínimo, no son 4K nativas. QA.csv registra dimensiones, decodificación, modo RGB y hashes únicos de 21 imágenes. ZIP íntegro de 25 archivos. Galería revisada: las nebulosas, galaxias y agujeros negros presentan similitudes de composición; mejorar variedad antes de aprobar. 60/70 recursos diseñados (85,7 %). 50/50 planetas diseñados, 39/50 candidatos técnicos y 0/50 aprobados. Entrega ZIP separada, sin binarios nuevos en GitHub.
+
+## Inventario de superficies planetarias / Planetary surfaces (5)
+
+- [ ] PS01 Verdant Coast — costa habitable con bosques, cascadas y montañas; original IA 1672 × 941 RGB PNG + JPEG UHD 3840 × 2160 ampliado; revisión comercial pendiente
+- [ ] PS02 Glacial Aurora — valle glaciar y auroras; RETENIDO por posible firma visible, sustituir; original IA 1672 × 941 RGB PNG + JPEG UHD 3840 × 2160 ampliado; revisión comercial pendiente
+- [ ] PS03 Twin Sun Canyon — desierto con cañones y dos soles; original IA 1672 × 941 RGB PNG + JPEG UHD 3840 × 2160 ampliado; revisión comercial pendiente
+- [ ] PS04 Magma Basin — volcanes y ríos de lava; original IA 1672 × 941 RGB PNG + JPEG UHD 3840 × 2160 ampliado; revisión comercial pendiente
+- [ ] PS05 Crystal Valley — valle de cristales y flora bioluminiscente; original IA 1672 × 941 RGB PNG + JPEG UHD 3840 × 2160 ampliado; revisión comercial pendiente
+
+## Registro piloto 10
+
+Cinco conceptos IA independientes, cinco PNG originales y cinco JPEG UHD ampliados con Lanczos (no 4K nativos). Escenas completas RGB, sin necesidad de transparencia. Diez archivos decodificados y verificados con dimensiones y hashes SHA-256 únicos; ZIP íntegro de 13 archivos con QA.csv, galería y documentación. PS02 Glacial Aurora presenta un elemento parecido a firma en esquina inferior derecha y queda retenido hasta sustituirlo. Una infografía generada en el intento de sustitución se descartó y no está incluida. Acumulado: 65/70 conceptos (92,9 %), 39 candidatos técnicos de planetas, ningún recurso aprobado comercialmente. Los cinco recursos finales serán lunas y asteroides. ZIP separado, no alojado en GitHub.

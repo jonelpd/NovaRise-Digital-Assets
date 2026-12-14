@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.2.8
+# NovaRise Digital Assets · prototipo 0.2.9
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -38,3 +38,6 @@ Diario bilingüe: 50/50 diseños de planetas, 39 candidatos técnicos y 0 aproba
 
 ## v0.2.8
 Diario bilingüe: 60/70 recursos diseñados (50 planetas y 10 fondos). Lote 09: diez PNG IA originales de 1672 × 941, exportaciones UHD ampliadas y fondo adicional procedural nativo 4K. No equivale a aprobación comercial ni a 4K nativo para los diez fondos. ZIP gráfico entregado aparte; vista previa sin indexación ni compra.
+
+## v0.2.9
+Diario bilingüe: 65/70 conceptos, cinco superficies planetarias nuevas (PNG originales 1672 × 941 y JPEG UHD ampliados). Una escena helada retenida por posible firma visible. No se incluyen binarios nuevos en GitHub; ninguna aprobación comercial. Vista previa sin indexación ni compra.
