@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión 0.2 · mejora visual y presentación del primer lanzamiento
+Actualización: 14/12/2026 · versión 0.2.1 · ampliación de Galactic Worlds a 50 planetas
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -16,7 +16,9 @@ Actualización: 14/12/2026 · versión 0.2 · mejora visual y presentación del 
 - [ ] Revisar navegación completa, versión inglesa y catálogo en dispositivos reales.
 - [ ] Validar competencia, precios y licencias.
 - [ ] Integrar la nueva portada generada en la web; revisar calidad de tarjetas de las otras colecciones.
-- [ ] Generar y revisar Galactic Worlds Vol. 1 y su muestra gratuita; portada comercial definitiva y control de calidad pendientes.
+- [x] Ampliar la especificación de Galactic Worlds Vol. 1 a 50 planetas y 70 recursos totales; actualizar ambas versiones de la web.
+- [x] Definir inventario de 50 planetas y criterios de calidad en `docs/GALACTIC-WORLDS.md`.
+- [ ] Generar y revisar los 50 planetas, 10 fondos, 5 superficies y 5 lunas/asteroides; preparar muestra gratuita de 5 recursos y portada comercial definitiva.
 - [ ] Preparar licencia, documentación y ZIP comercial.
 - [ ] Publicar en itch.io tras revisión; vincular fichas de productos reales.
 - [ ] Validar identidad, textos legales y alojamiento.

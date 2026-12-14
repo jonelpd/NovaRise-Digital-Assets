@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.2
+# NovaRise Digital Assets · prototipo 0.2.1
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -14,3 +14,6 @@ El diseño utiliza los valores de color de NovaRise Games como referencia, con C
 
 ## v0.2
 Portada más compacta en móvil, menú desplegable, ficha de Galactic Worlds, buscador insensible a tildes y botón de limpiar filtros. Nueva portada cinematográfica generada por separado; aún no integrada en el repositorio. Las imágenes de la web siguen siendo conceptuales.
+
+## v0.2.1
+Galactic Worlds Vol. 1 pasa a 50 planetas y 70 recursos previstos. Inventario y criterios de producción: `docs/GALACTIC-WORLDS.md`. Precio provisional y muestra prevista sin cambios. No hay recursos comerciales nuevos publicados.
