@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión web 0.2.7 · lote piloto de producción 08
+Actualización: 14/12/2026 · versión web 0.2.8 · lote piloto de producción 09
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -110,3 +110,14 @@ Actualización: 14/12/2026 · versión web 0.2.7 · lote piloto de producción 0
 - [ ] Mejorar la calidad de las alternativas procedurales, que tienen aspecto estilizado, iluminación plana en algunos casos y no igualan el detalle de los conceptos. Regenerar conceptos a resolución objetivo; Ignara y otros diez mundos carecen de candidato a 2048 px. Validar en juegos y revisar derechos/licencia.
 - [ ] Producir 10 fondos espaciales, 5 superficies planetarias y 5 lunas/asteroides. Completar inventario de 70 recursos y revisión artística/técnica antes de publicar.
 - Acumulado: 50/50 diseños de planetas y 50/70 recursos conceptuales (71,4 %); 39/50 planetas cumplen dimensiones y alfa básicos; 0/50 aprobados para venta. Los binarios se entregan aparte; no están alojados en GitHub. Próxima producción: fondos espaciales.
+
+## Lote piloto 09 — fondos espaciales cinematográficos
+
+- [x] Generar diez fondos IA independientes: cuatro nebulosas, tres galaxias espirales y tres escenas de agujero negro, dos con asteroides.
+- [x] Conservar los diez PNG RGB originales de 1672 × 941 y exportar diez JPEG UHD de 3840 × 2160 mediante recorte mínimo y ampliación Lanczos. Las exportaciones no son 4K nativas.
+- [x] Crear un fondo procedural adicional, Dark Star Atlas, nativo 3840 × 2160 PNG RGB, con espacio oscuro y estrellas discretas para mapas; no se cuenta entre los 70 recursos.
+- [x] Verificar decodificación, dimensiones, formato RGB y 21 hashes SHA-256 distintos; ZIP íntegro (25 archivos), QA.csv, documentación y galería.
+- [x] Actualizar web bilingüe v0.2.8 con 60/70 recursos diseñados (85,7 %), incluidos los 50 planetas y 10 fondos. Se mantienen 39 candidatos técnicos de planetas y 0 aprobados.
+- [ ] Mejorar diversidad entre las tres familias visuales y alcanzar resolución objetivo nativa para los fondos; verificar derechos, integración y calidad artística antes de vender. Los fondos no tienen transparencia porque son escenarios completos.
+- [ ] Producir 5 superficies planetarias y 5 lunas/asteroides; revisión final de los 70 recursos.
+- El lote de imágenes se entrega por separado; los binarios no están alojados en GitHub. Web original de NovaRise Games intacta.

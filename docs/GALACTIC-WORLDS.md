@@ -119,3 +119,20 @@ Siete diseños desérticos y rocosos nuevos, dos variantes por diseño. Se conse
 ## Registro piloto 08
 
 Cinco nuevos mundos volcánicos completan el inventario de 50 diseños. Una lámina IA 1536 × 1024 se conserva como maestro; cinco conceptos recortados mediante máscaras elípticas manuales se exportan a 484–502 px sin reescalar. Cinco alternativas procedurales independientes de 2048 × 2048 nativos (Python, NumPy, SciPy, Pillow) con emisión, relieve, calderas y fracturas. Diez PNG: alfa 0–255, centro opaco, esquinas transparentes y hashes distintos; ZIP íntegro con 15 archivos. Comparativa visual confirma una diferencia artística notable: los candidatos procedurales son estilizados y requieren refinamiento. No equivalen a los conceptos hiperrealistas. 50/50 diseños, 39/50 candidatos técnicos y 0/50 aprobados para venta. 50/70 recursos conceptuales totales; 20 complementarios pendientes. ZIP entregado aparte; sin binarios nuevos en GitHub.
+
+## Inventario de fondos espaciales / Space backgrounds (10)
+
+- [ ] BG01 Violet Frontier — nebulosa violeta y dorada, área oscura; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+- [ ] BG02 Event Horizon — agujero negro con disco dorado; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+- [ ] BG03 Nebula Heart — nebulosa multicolor; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+- [ ] BG04 Golden Spiral — galaxia espiral dorada y azul; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+- [ ] BG05 Amber Galaxy — galaxia con anillos internos ámbar; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+- [ ] BG06 Twin Moon Nebula — nebulosa con planeta y luna; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+- [ ] BG07 Accretion Storm — agujero negro y asteroides; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+- [ ] BG08 Stellar Whirlpool — galaxia espiral con compañeras; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+- [ ] BG09 Abyss Passage — agujero negro inclinado y escombros; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+- [ ] BG10 Cosmic Veil — nebulosa violeta y cian; original IA 1672 × 941 RGB PNG + exportación JPEG 3840 × 2160 ampliada; revisión comercial pendiente
+
+## Registro piloto 09
+
+10 fondos nuevos y un extra opcional Dark Star Atlas (PNG procedural nativo 3840 × 2160). El extra no se suma al objetivo de 70. Los fondos IA originales son 1672 × 941; las exportaciones UHD se han ampliado mediante Lanczos, con recorte mínimo, no son 4K nativas. QA.csv registra dimensiones, decodificación, modo RGB y hashes únicos de 21 imágenes. ZIP íntegro de 25 archivos. Galería revisada: las nebulosas, galaxias y agujeros negros presentan similitudes de composición; mejorar variedad antes de aprobar. 60/70 recursos diseñados (85,7 %). 50/50 planetas diseñados, 39/50 candidatos técnicos y 0/50 aprobados. Entrega ZIP separada, sin binarios nuevos en GitHub.
