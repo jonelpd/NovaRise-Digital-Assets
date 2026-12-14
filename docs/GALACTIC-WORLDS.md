@@ -28,13 +28,13 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 ### Helados / Ice worlds (8)
 
 - [ ] Cryon — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
-- [ ] Nivara
-- [ ] Frostveil
-- [ ] Glaciera
-- [ ] Borealis
-- [ ] Iskaron
-- [ ] Paleon
-- [ ] Vesper Ice
+- [ ] Nivara — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Frostveil — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Glaciera — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Borealis — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Iskaron — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Paleon — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
+- [ ] Vesper Ice — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
 
 ### Desérticos y rocosos / Desert and rocky worlds (8)
 
@@ -107,3 +107,7 @@ Seis nuevos mundos exóticos (23/50 acumulados). Cada mundo tiene dos variantes:
 ## Registro piloto 05
 
 Ocho mundos habitables nuevos mediante renderizador procedural reproducible (Python, NumPy, SciPy y Pillow); semillas y parámetros independientes de terreno, océanos, vegetación, hielo y nubosidad. Los ocho PNG tienen 2048 × 2048 nativos, alfa 0–255, centro opaco, esquinas transparentes y hashes distintos. ZIP íntegro, QA.csv y vista previa sobre fondos alternos incluidos. Arte más estilizado que el objetivo hiperrealista: requiere revisión artística, bordes, integración y licencia. El cartel IA obtenido se descarta como recurso comercial y no se incluye en el ZIP. 31/50 mundos diseñados, 20/50 candidatos técnicos y 0/50 aprobados. Entrega separada; no se suben binarios al repositorio.
+
+## Registro piloto 06
+
+Siete mundos helados nuevos mediante renderizador procedural reproducible (Python, NumPy, SciPy y Pillow), con semillas y parámetros distintos para hielo, relieve, fracturas, cráteres, iluminación y color. Los siete PNG tienen 2048 × 2048 nativos, alfa 0–255, centro opaco, esquinas transparentes y hashes distintos. ZIP íntegro; QA.csv, scripts de renderizado y empaquetado y vista previa incluidos. Los mundos muestran similitudes estilísticas y no alcanzan todavía la fidelidad hiperrealista objetivo. Se requiere revisión artística, integración y licencia. 38/50 mundos diseñados, 27/50 candidatos técnicos y 0/50 aprobados. Entrega separada; no se suben binarios al repositorio.

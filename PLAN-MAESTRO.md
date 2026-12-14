@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 14/12/2026 · versión web 0.2.4 · lote piloto de producción 05
+Actualización: 14/12/2026 · versión web 0.2.5 · lote piloto de producción 06
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -80,3 +80,12 @@ Actualización: 14/12/2026 · versión web 0.2.4 · lote piloto de producción 0
 - [ ] Mejorar fidelidad hiperrealista, variedad de relieve/nubes y revisar bordes; probar en videojuegos y validar derechos/licencia. Aurelia y Verdantia todavía necesitan resolución nativa objetivo.
 - Un resultado IA fue un cartel promocional y no un conjunto de PNG independientes: excluido de la producción y de la web; sus afirmaciones comerciales no están verificadas.
 - Acumulado: 31/50 mundos distintos, 20/50 candidatos cumplen dimensiones y alfa básicos; 0/50 aprobados para venta. ZIP, QA y código reproducible entregados aparte; PNG no alojados en GitHub. Próximos lotes: 7 helados, 7 desérticos/rocosos y 5 volcánicos pendientes.
+
+## Lote piloto 06 — mundos helados
+
+- [x] Producir siete candidatos procedurales individuales a 2048 × 2048 RGBA nativos: Nivara, Frostveil, Glaciera, Borealis, Iskaron, Paleon y Vesper Ice.
+- [x] Implementar parámetros y semillas reproducibles de cobertura de hielo, relieve, fracturas, cráteres, iluminación y color.
+- [x] Verificar los siete PNG: dimensiones, alfa 0–255, centro opaco, cuatro esquinas transparentes y SHA-256 distintos. Comprobar integridad del ZIP y revisar galería sobre fondos alternos claros/oscuros.
+- [x] Actualizar diario bilingüe v0.2.5: 38/50 diseños (76 %), 27 candidatos técnicos y 0 aprobados.
+- [ ] Mejorar la diferenciación visual, iluminación y fidelidad hiperrealista de los candidatos; Cryon sigue pendiente de resolución nativa objetivo. Pruebas dentro de videojuegos y revisión comercial pendientes.
+- Acumulado: 38/50 mundos distintos diseñados; 27/50 candidatos cumplen dimensiones y alfa básicos; 0/50 aprobados para venta. ZIP, QA y código reproducible se entregan aparte; los PNG no están en GitHub. Próximos lotes: 7 desérticos/rocosos y 5 volcánicos pendientes.

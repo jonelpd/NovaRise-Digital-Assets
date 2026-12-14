@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.2.4
+# NovaRise Digital Assets · prototipo 0.2.5
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -26,3 +26,6 @@ Diario bilingüe actualizado: 23/50 conceptos, 12 candidatos técnicos y 0 aprob
 
 ## v0.2.4
 Diario bilingüe actualizado: 31/50 diseños, 20 candidatos técnicos y 0 aprobados para venta. Lote 05: ocho habitables procedurales a 2048 px nativos, entregados aparte con código reproducible y QA. Los PNG no están incluidos en el repositorio. Continúa la vista previa sin indexación ni compra.
+
+## v0.2.5
+Diario bilingüe actualizado: 38/50 diseños, 27 candidatos técnicos y 0 aprobados para venta. Lote 06: siete helados procedurales a 2048 px nativos, entregados aparte con código reproducible y QA. Los PNG no están incluidos en el repositorio. Continúa la vista previa sin indexación ni compra.
