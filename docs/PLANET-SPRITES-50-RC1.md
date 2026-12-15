@@ -7,3 +7,7 @@
 **Declaración IA:** sí, gráficos. Confirmar además las categorías aplicables de código y texto en la ficha. Las condiciones europeas de OpenAI no garantizan protección de derechos de autor ni ausencia de infracción; el vendedor debe verificar procedencia, derechos y aceptar la licencia propuesta. No se publica ni se suben archivos comerciales al repositorio.
 
 **Fuentes:** [Pautas de itch.io](https://itch.io/docs/creators/quality-guidelines#ai-disclosure), [Primera página itch.io](https://itch.io/docs/creators/getting-started), [Condiciones europeas OpenAI](https://openai.com/policies/eu-terms-of-use/).
+
+## Segunda auditoría · 15/12/2026
+
+Se recuperaron los tres ZIP privados. Verificados 150 PNG únicos, dimensiones, hashes, alfa y perímetros transparentes; la muestra contiene 10 PNG idénticos al paquete de pago. La licencia propuesta coincide en ambos. Se mantienen los gráficos originales, con las limitaciones de resolución y estilo ya declaradas. Kit privado revisado con portada 630 × 500, hoja visual y registro QA. Precio sugerido sin cambios. No hay prueba Unity/Godot ni comprobación de apertura local por restricciones del entorno. Pendientes: aprobación de derechos/licencia, fiscalidad/cobros, borrador itch.io y verificación de descargas. Sin publicación.
