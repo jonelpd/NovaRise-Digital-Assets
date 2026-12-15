@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · versión web 0.3.3 · alternativas nativas 2048
+Actualización: 15/12/2026 · versión web 0.3.4 · selección artística
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -176,3 +176,12 @@ Actualización: 15/12/2026 · versión web 0.3.3 · alternativas nativas 2048
 - [x] Actualizar portadas bilingües y metadatos de galería: 50/50 planetas disponen de candidato nativo de 2048 px, 0/70 aprobados. Las miniaturas de estos 11 siguen mostrando los conceptos previos y se identifican como variantes; los nuevos archivos gráficos se entregan aparte.
 - [ ] Mejorar fidelidad hiperrealista y elegir la variante final de cada planeta; revisar 15 escenarios y 5 lunas/asteroides para resolución nativa objetivo. Pruebas de integración, derechos, licencia, muestra gratuita y venta siguen pendientes.
 - [ ] Verificar despliegue y funcionamiento de la versión actual en dispositivos reales. No modificar NovaRise Games. Mantener vista previa sin indexación ni compra.
+
+## v0.3.4 — selección artística y coherencia del paquete
+
+- [x] Revisar las variantes disponibles y priorizar el arte visual de 29 planetas (11 conceptos previos y 18 alternativas de lotes anteriores); conservar los otros 41 recursos. No se generan nuevas imágenes ni se reescalan las existentes.
+- [x] Preparar ZIP de revisión limpio: 70 PNG seleccionados, CSV de rutas relativas y procedencia, hoja visual e informe (73 archivos). Comprobar íntegramente ZIP y los 70 hashes/rutas; sin documentación histórica contradictoria. Conservar v0.3.3 como archivo de producción con los 50 candidatos técnicos.
+- [x] Verificar 68 miniaturas existentes contra las generadas desde los PNG seleccionados y sustituir las otras dos (Ignara y Glacial Aurora) por nuevas miniaturas de 144 × 81. Actualizar dimensiones y metadatos de las 29 variantes y mostrar resolución en tarjetas. Solo miniaturas públicas.
+- [x] Actualizar web bilingüe y README: 21/50 planetas seleccionados a 2048 nativos, 29 recortes IA de menor resolución (405–1270 px). Los 50 candidatos técnicos archivados no equivalen a selección comercial. 0/70 aprobados.
+- [ ] Regenerar individualmente los planetas que no alcanzan calidad visual y resolución suficiente; mejorar diversidad de fondos, comprobar bordes y coherencia artística a tamaño real. No sustituir arte de calidad por resolución sin mejora visual.
+- [ ] Probar recursos en un prototipo de juego; verificar licencia, derechos y declaración IA. Preparar muestra gratuita de 5 recursos y ZIP comercial tras aprobación. Revisar despliegue. NovaRise Games intacta.
