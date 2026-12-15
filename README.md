@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.3.4
+# NovaRise Digital Assets · prototipo 0.3.5
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -56,3 +56,6 @@ Correcciones de Ignara y Glacial Aurora; miniaturas y estado de galería actuali
 
 ## v0.3.4
 Selección artística provisional: 29 recortes IA recuperados, 41 recursos conservados. 21 planetas seleccionados de 2048 px nativos; 50 candidatos técnicos conservados en el archivo v0.3.3. Galería con dimensiones reales y 70 miniaturas verificadas contra la selección (68 conservadas, 2 sustituidas). ZIP privado limpio de 70 PNG y 3 documentos; 0 aprobados. Sin indexación ni compra.
+
+## v0.3.5
+Laboratorio de integración privado (`tools/laboratorio.html`), 70 archivos verificados, 495 composiciones y 15 adaptaciones panorámicas. Sintaxis JS comprobada; navegador bloqueado, pruebas interactivas pendientes. No se cambia la selección gráfica v0.3.4. Los originales no están en GitHub: usar el ZIP privado para ejecutar el laboratorio. Dos intentos de regeneración fallaron; 0/70 aprobados comercialmente.

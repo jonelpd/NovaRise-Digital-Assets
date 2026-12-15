@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · versión web 0.3.4 · selección artística
+Actualización: 15/12/2026 · versión web 0.3.5 · laboratorio de integración
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -185,3 +185,13 @@ Actualización: 15/12/2026 · versión web 0.3.4 · selección artística
 - [x] Actualizar web bilingüe y README: 21/50 planetas seleccionados a 2048 nativos, 29 recortes IA de menor resolución (405–1270 px). Los 50 candidatos técnicos archivados no equivalen a selección comercial. 0/70 aprobados.
 - [ ] Regenerar individualmente los planetas que no alcanzan calidad visual y resolución suficiente; mejorar diversidad de fondos, comprobar bordes y coherencia artística a tamaño real. No sustituir arte de calidad por resolución sin mejora visual.
 - [ ] Probar recursos en un prototipo de juego; verificar licencia, derechos y declaración IA. Preparar muestra gratuita de 5 recursos y ZIP comercial tras aprobación. Revisar despliegue. NovaRise Games intacta.
+
+## v0.3.5 — laboratorio de integración privado
+
+- [x] Verificar los 70 candidatos seleccionados v0.3.4 contra las rutas, dimensiones y SHA-256 del inventario. Los PNG no se modifican.
+- [x] Comprobar 495 composiciones Pillow: 55 objetos a 64, 128 y 256 px sobre tres colores de fondo. Verificar esquinas; no equivale a certificar todos los bordes. Adaptar los 15 escenarios a 1280 × 720 en prueba, sin cambiar originales.
+- [x] Crear laboratorio HTML privado con selección de 55 objetos y 15 escenarios, escalas y fondos de inspección. Validar sintaxis JavaScript con Node. Entrega ZIP de 78 archivos, íntegro, con 70 PNG, código, inventario, QA y dos composiciones estáticas.
+- [x] Registrar que dos intentos de regeneración artística fallaron por error del servicio. No sustituir por renderizados procedurales. Mantener selección v0.3.4 (21/50 planetas seleccionados con 2048 nativos, 0/70 aprobados).
+- [ ] Probar interacción y adaptación móvil del laboratorio: Chromium bloqueó archivos locales y HTTP local. No se realizaron pruebas Unity/Godot. Revisión artística y de bordes sigue pendiente.
+- [ ] Reanudar regeneración individual de los 21 planetas procedurales cuando el servicio funcione, priorizando calidad artística, y revisar 29 recortes IA, 15 escenarios y 5 lunas/asteroides. Validar derechos, licencia, muestra gratuita y publicación comercial.
+- Los originales se entregan aparte; el repositorio solo incorpora código del laboratorio y documentación. No publicar originales ni modificar NovaRise Games.
