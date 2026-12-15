@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.16 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
+Actualización: 15/12/2026 · fase 0.3.17 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -274,3 +274,10 @@ Actualización: 15/12/2026 · fase 0.3.16 · versión web 0.3.7 · candidato com
 - [x] Confirmar enlace público exacto. No se realizó compra ni descarga del ZIP de pago (prueba omitida por decisión del propietario). No se confirma ninguna venta.
 - [ ] La ficha pública aún indica In development, enlace externo Blog y duración de sesión A few seconds. Recomendar Released si el producto v1.0 se considera terminado y corregir metadatos cuando sea posible. Prueba Godot pendiente; no afirmar certificación. Derechos, obligaciones fiscales españolas y validación efectiva de retenciones siguen sujetos a confirmación del titular. Reparto de ingresos aplazado.
 - [ ] Publicar anuncio devlog, preparar promoción y actualizar presencia web con enlace verificado en alojamiento compatible con finalidad comercial; no convertir GitHub Pages en tienda ni modificar NovaRise Games. Sin cambios en los binarios.
+
+## v0.3.17 — campaña orgánica de lanzamiento (15/12/2026)
+
+- [x] Reconfirmar ficha pública de Galactic Worlds, precio 4,99 USD, ZIP v1.0, muestra gratuita y aviso IA. No confundir disponibilidad pública con indexación en buscadores ni ventas.
+- [x] Crear `docs/LANZAMIENTO-GALACTIC-WORLDS.md` con devlog en inglés, textos para Facebook, X y Telegram, calendario de siete días y métricas de producto. Presupuesto inicial propuesto 0 EUR; sin descuento ni modificación del reparto.
+- [x] Revisar `index.html` y README: la web actual permanece como prototipo noindex; los límites de GitHub Pages excluyen sitios principalmente comerciales. Mantener código fuente independiente y preparar migración a alojamiento compatible antes de activar la tienda y SEO. No se modifican los HTML públicos ni NovaRise Games.
+- [ ] Publicar devlog y campaña en canales autorizados; no hay acceso autenticado a itch.io ni se han publicado anuncios. Verificar indexación, revisar métricas de siete días y decidir alojamiento comercial. Continúan los pendientes registrados en v0.3.16.
