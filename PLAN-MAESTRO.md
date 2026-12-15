@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.8 · versión web 0.3.7 · candidato comercial Planet Sprites 50 RC1
+Actualización: 15/12/2026 · fase 0.3.9 · versión web 0.3.7 · candidato comercial Planet Sprites 50 RC1
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -220,3 +220,11 @@ Actualización: 15/12/2026 · fase 0.3.8 · versión web 0.3.7 · candidato come
 - [x] Preparar portada de listado 630 × 500 con sprites reales, conservar panorámica 1280 × 720 y ampliar kit privado a 14 archivos con informe y CSV de segunda auditoría. Referencia: https://itch.io/docs/creators/getting-started . Precio propuesto 4,99 USD, sin cambios; comparación orientativa con Pixel Planets a 3 USD y listados de itch.io, no equivalencia exacta ni previsión de ventas.
 - [ ] Navegación local y HTTPS interceptado bloqueados por política Chromium; no se valida la apertura local. No hay Unity/Godot instalados; prueba de motor pendiente. Mantener licencia propuesta y confirmar derechos, precio, identidad fiscal y cobros; crear borrador itch.io, declarar IA en categorías aplicables y comprobar descargas antes de autorizar publicación. Sin ventas activas.
 - Solo documentación en GitHub; la web conserva su código visual v0.3.7, noindex y ninguna compra. Archivos comerciales privados y NovaRise Games intacta.
+
+## v0.3.9 — preparación de publicación y prueba de motor privada (15/12/2026)
+
+- [x] Reabrir ZIP principal, muestra y kit revisado. Verificar CRC, 150 PNG frente al manifiesto (dimensiones, RGBA y SHA-256), 10 PNG gratuitos idénticos y licencia propuesta idéntica. Sin modificar los gráficos ni sus ZIP RC1.
+- [x] Preparar kit privado de publicación (17 archivos): descripción HTML bilingüe orientada a compradores, campos de itch.io, guía de borrador, portada, catálogo, capturas, licencia propuesta y Preflight.json con hashes de ambos ZIP. Precio sugerido 4,99 USD; licencia y derechos pendientes de aprobación.
+- [x] Preparar proyecto QA privado Godot 4.x con 100 PNG originales, 50 tarjetas, selector de tamaño 256/512 y tres fondos, comprobación de carga y dimensiones y salida de diagnóstico. Verificar CRC y coincidencia binaria de las 100 texturas. Sin ejecutar Godot: no hay motor instalado, no equivale a aprobación de integración. No subir al repositorio ni distribuir el proyecto QA.
+- [x] Consultar documentación oficial de itch.io sobre acceso Draft, precio, pagos y declaración IA. Recomendar Collected by itch.io si elegible; requiere Tax Interview y no sustituye obligaciones fiscales españolas. https://itch.io/docs/creators/payments ; https://itch.io/docs/creators/access-control ; https://itch.io/docs/creators/quality-guidelines#ai-disclosure .
+- [ ] Ejecutar proyecto QA en Godot 4 y confirmar 100/100 importaciones y revisión visual; propietario debe confirmar licencia, procedencia, precio, cobros y obligaciones fiscales. Después preparar ZIP con licencia aprobada y README actualizado, crear borrador itch.io, comprobar descargas y autorizar publicación. Sin conexión autenticada a itch.io disponible: no se creó borrador remoto ni venta activa. No modificar web visual v0.3.7 ni NovaRise Games.
