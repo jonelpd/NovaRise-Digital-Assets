@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.10 · versión web 0.3.7 · candidato comercial Planet Sprites 50 RC1
+Actualización: 15/12/2026 · fase 0.3.11 · versión web 0.3.7 · candidato comercial Planet Sprites 50 RC1
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -235,3 +235,9 @@ Actualización: 15/12/2026 · fase 0.3.10 · versión web 0.3.7 · candidato com
 - [x] Personalizar tema de itch.io con paleta espacial, banner y fondo promocionales generados por IA; eliminar título duplicado y guardar. El banner es arte promocional, no una prueba de los sprites entregados; el catálogo muestra los recursos. Se aprecia repetición del fondo en los bordes, ajuste opcional pendiente.
 - [x] Releer LICENSE-PROPOSED.txt y README.md de los ZIP RC1: licencia sigue expresamente en borrador. Sin cambios en los binarios.
 - [ ] Confirmar declaración IA en metadatos de itch.io (no visible en capturas finales), derechos/procedencia, aprobación expresa de la licencia por vendedor, identidad fiscal y cobros. Sustituir licencia y README de ambos ZIP por versiones aprobadas y verificar descargas, prueba Godot y presentación móvil. No publicar ni activar ventas antes de aprobación. Sin acceso autenticado del asistente a itch.io; comprobación basada en capturas, no en inspección remota. Web GitHub Pages v0.3.7 y NovaRise Games intactas.
+
+## v0.3.11 — licencia v1.0 aprobada y paquetes de distribución (15/12/2026)
+
+- [x] El propietario aprueba expresamente las condiciones propuestas de licencia comercial: uso personal/comercial, modificación, múltiples proyectos, sin regalías ni atribución obligatoria, no exclusividad ni redistribución independiente; iguales condiciones para la muestra.
+- [x] Preparar Galactic-Worlds-50-Planets-v1.0.zip y Galactic-Worlds-5-Planets-Free-v1.0.zip, sustituyendo LICENSE-PROPOSED.txt por LICENSE.txt bilingüe y actualizando README.md. Verificar CRC, 155/13 archivos, 150/10 PNG con hashes originales y manifiestos intactos, muestra idéntica a sus equivalentes de pago y licencia idéntica en ambos. Los gráficos y demás archivos no cambian. Archivos privados, no se incorporan a GitHub.
+- [ ] Sustituir los RC1 en el borrador itch.io por v1.0; marcar únicamente la muestra como demo gratuita. Verificar descargas reales, declaración IA en metadatos, derechos/procedencia, configuración fiscal y cobros, prueba Godot y autorización de publicación. La aprobación de condiciones no equivale a verificación de titularidad ni autorización de publicación. Sin venta activa ni cambios visuales en la web GitHub Pages v0.3.7 o NovaRise Games.
