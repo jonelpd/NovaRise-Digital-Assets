@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.12 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
+Actualización: 15/12/2026 · fase 0.3.13 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -248,3 +248,9 @@ Actualización: 15/12/2026 · fase 0.3.12 · versión web 0.3.7 · candidato com
 - [x] Propietario confirma descarga satisfactoria de muestra gratuita desde itch.io y presencia de los 10 archivos gráficos esperados. Confirmación del usuario, no verificación remota ni cotejo de hashes del ZIP descargado. Descarga del paquete de pago y comprobación de LICENSE.txt en la copia descargada pendientes de confirmación específica.
 - [x] Capturas confirman método Collected by itch.io, paid later, datos fiscales On File y cuenta habilitada para aceptar pagos; PayPal conectado. Validación fiscal definitiva y retención efectiva pendientes; el registro indica una entrevista anterior, por lo que conviene confirmar versión con soporte. No se almacenan datos fiscales personales en el repositorio.
 - [ ] Reparto de ingresos aplazado por decisión del propietario; sin modificar comisión. Confirmar derechos/procedencia, declaración IA en metadatos, prueba de motor, revisión móvil, obligaciones fiscales españolas, descarga del paquete completo y autorización de publicación. Producto sigue en borrador; no activar ventas ni modificar NovaRise Games.
+
+## v0.3.13 — auditoría documental de procedencia y derechos (15/12/2026)
+
+- [x] Cotejar MANIFEST.csv de v1.0, inventario y ZIP de selección v0.3.6: 50 tipos de creación y hashes históricos coincidentes; 50 PNG fuente idénticos píxel a píxel tras limpieza alfa=1 y RGB bajo alfa cero; 150 hashes de distribución verificados. Los 20 procedurales coinciden con los PNG originales de lotes 02, 05 y 06. Revisar los tres scripts: sin lectura observada de texturas externas; no se ejecutaron nuevamente. 30 diseños IA documentados, sin comprobación exhaustiva de prompts/insumos. Informe y CSV de trazabilidad entregados en privado.
+- [x] Revisar hoja de 50 sprites reales: sin marcas o firmas evidentes; no se hizo búsqueda inversa ni certificación de titularidad. Licencias v1.0 idénticas en ambos ZIP; diez PNG gratuitos idénticos a los de pago. Consultar condiciones europeas OpenAI, términos y declaración IA itch.io, arts. 5 y 10 LPI española. Licencia limitada a derechos legítimos; no prometer exclusividad ni garantía de copyright de IA.
+- [ ] Titular debe confirmar procedencia autorizada e insumos sin material ajeno no autorizado; verificar metadatos IA y distinguir arte promocional de sprites descargables. Pendientes prueba Godot, descarga de pago, LICENSE.txt de muestra descargada, revisión móvil, obligaciones fiscales españolas y autorización final de publicación. Retención efectiva y validación fiscal pendientes; reparto de ingresos aplazado. Sin modificaciones de paquetes, publicación ni cambios a NovaRise Games.
