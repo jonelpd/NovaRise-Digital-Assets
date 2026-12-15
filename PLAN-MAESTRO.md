@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · versión web 0.3.5 · laboratorio de integración
+Actualización: 15/12/2026 · versión web 0.3.6 · mejora artística de Aurora
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -195,3 +195,11 @@ Actualización: 15/12/2026 · versión web 0.3.5 · laboratorio de integración
 - [ ] Probar interacción y adaptación móvil del laboratorio: Chromium bloqueó archivos locales y HTTP local. No se realizaron pruebas Unity/Godot. Revisión artística y de bordes sigue pendiente.
 - [ ] Reanudar regeneración individual de los 21 planetas procedurales cuando el servicio funcione, priorizando calidad artística, y revisar 29 recortes IA, 15 escenarios y 5 lunas/asteroides. Validar derechos, licencia, muestra gratuita y publicación comercial.
 - Los originales se entregan aparte; el repositorio solo incorpora código del laboratorio y documentación. No publicar originales ni modificar NovaRise Games.
+
+## v0.3.6 — primera regeneración artística individual
+
+- [x] Regenerar Aurora (GW002) mediante IA individual a 1254 × 1254 RGBA nativos; conservar el maestro original y el candidato procedural anterior a 2048 px. No ampliar ni atribuir resolución inexistente.
+- [x] Normalizar alfa, eliminar componentes aislados y hacer opaco el interior; comprobar esquinas alfa 0, centro 255, dimensiones y comparación visual sobre fondos claro, gris y oscuro. La nueva versión tiene mayor riqueza visual, pero requiere revisión de bordes y resolución.
+- [x] Seleccionar Aurora provisionalmente y mantener los otros 69 PNG sin cambios. ZIP de revisión de 73 archivos y ZIP de mejora de 6 archivos íntegros; verificar 70 rutas, dimensiones y hashes, sin duplicados exactos.
+- [x] Actualizar miniatura de Aurora a partir del PNG elegido (144 × 81 WebP), metadatos de galería, portadas bilingües e inventario; 20/50 planetas seleccionados a 2048 nativos, 30 por debajo. Se mantienen los 50 candidatos técnicos históricos.
+- [ ] Regenerar los otros 20 planetas procedurales. Edenis: el intento devolvió una infografía descartada; no se contabiliza como recurso. Revisar 30 planetas de menor resolución, 15 escenarios y 5 lunas/asteroides. Validar licencia y derechos, pruebas en juego y muestra gratuita. Las pruebas de integración v0.3.5 corresponden a la selección anterior. 0/70 aprobados. No publicar originales ni modificar NovaRise Games.

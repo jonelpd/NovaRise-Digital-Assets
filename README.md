@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.3.5
+# NovaRise Digital Assets · prototipo 0.3.6
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -59,3 +59,6 @@ Selección artística provisional: 29 recortes IA recuperados, 41 recursos conse
 
 ## v0.3.5
 Laboratorio de integración privado (`tools/laboratorio.html`), 70 archivos verificados, 495 composiciones y 15 adaptaciones panorámicas. Sintaxis JS comprobada; navegador bloqueado, pruebas interactivas pendientes. No se cambia la selección gráfica v0.3.4. Los originales no están en GitHub: usar el ZIP privado para ejecutar el laboratorio. Dos intentos de regeneración fallaron; 0/70 aprobados comercialmente.
+
+## v0.3.6
+Primera regeneración individual IA: Aurora, 1254 × 1254 nativos, alfa corregido; se conserva anterior de 2048. Galería actualizada, 70 archivos seleccionados verificados, 20 planetas de 2048 nativos. Los originales y los ZIP gráficos se entregan aparte; laboratorio v0.3.5 representa la selección anterior. Sin compra, indexación ni aprobación comercial.
