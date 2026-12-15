@@ -11,3 +11,7 @@
 ## Segunda auditoría · 15/12/2026
 
 Se recuperaron los tres ZIP privados. Verificados 150 PNG únicos, dimensiones, hashes, alfa y perímetros transparentes; la muestra contiene 10 PNG idénticos al paquete de pago. La licencia propuesta coincide en ambos. Se mantienen los gráficos originales, con las limitaciones de resolución y estilo ya declaradas. Kit privado revisado con portada 630 × 500, hoja visual y registro QA. Precio sugerido sin cambios. No hay prueba Unity/Godot ni comprobación de apertura local por restricciones del entorno. Pendientes: aprobación de derechos/licencia, fiscalidad/cobros, borrador itch.io y verificación de descargas. Sin publicación.
+
+## Paquetes v1.0 · licencia aprobada (15/12/2026)
+
+El propietario aprobó las condiciones de la licencia. Ambos ZIP privados v1.0 incluyen LICENSE.txt bilingüe y README actualizado; los 150 PNG de pago y los 10 de muestra conservan sus hashes originales y manifiestos. Integridad CRC verificada. Pendientes: reemplazar RC1 en borrador itch.io, confirmar descargas, derechos/procedencia, metadatos IA, cobros/fiscalidad, prueba Godot y autorización de lanzamiento. Sin publicación activa.
