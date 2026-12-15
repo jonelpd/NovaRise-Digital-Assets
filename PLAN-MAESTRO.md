@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · versión web 0.3.2 · correcciones 01
+Actualización: 15/12/2026 · versión web 0.3.3 · alternativas nativas 2048
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -167,3 +167,12 @@ Actualización: 15/12/2026 · versión web 0.3.2 · correcciones 01
 - [x] Actualizar miniaturas de ambos recursos y estados de revisión en galería y portadas bilingües. Solo miniaturas de baja resolución; originales privados.
 - [ ] Revisar bordes de Ignara, alcanzar resolución nativa objetivo en 11 planetas, 15 escenarios y 5 lunas/asteroides. 39 candidatos técnicos de planetas, sin cambios.
 - [ ] Revisar despliegue, calidad artística, pruebas en juego, derechos/licencia y muestra gratuita. Sin venta activa.
+
+## v0.3.3 — alternativas de resolución nativa
+
+- [x] Producir 11 alternativas procedurales independientes de 2048 × 2048 RGBA: Aurelia, Verdantia, Cryon, Dunaris, Ignara, Abyssara, Aqualis, Ceruleon, Neridia, Pelagia, Tideon. No son ampliaciones ni reproducciones exactas del arte anterior.
+- [x] Incorporar ruido multiescala, relieve, costas, hielo, lava y nubosidad con deformación de vórtices, semillas y código reproducible. Revisar comparación visual: algunos conceptos anteriores tienen mayor fuerza artística.
+- [x] Verificar los 11 PNG (dimensiones, alfa 0–255, centro opaco, esquinas transparentes y SHA-256 distintos). Actualizar inventario de 70 candidatos; ZIP de mejoras íntegro de 27 archivos y consolidado de 118 archivos, con 70 candidatos y conservación de las 11 versiones anteriores.
+- [x] Actualizar portadas bilingües y metadatos de galería: 50/50 planetas disponen de candidato nativo de 2048 px, 0/70 aprobados. Las miniaturas de estos 11 siguen mostrando los conceptos previos y se identifican como variantes; los nuevos archivos gráficos se entregan aparte.
+- [ ] Mejorar fidelidad hiperrealista y elegir la variante final de cada planeta; revisar 15 escenarios y 5 lunas/asteroides para resolución nativa objetivo. Pruebas de integración, derechos, licencia, muestra gratuita y venta siguen pendientes.
+- [ ] Verificar despliegue y funcionamiento de la versión actual en dispositivos reales. No modificar NovaRise Games. Mantener vista previa sin indexación ni compra.

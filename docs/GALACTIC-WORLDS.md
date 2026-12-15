@@ -14,8 +14,8 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Templados y habitables / Temperate and habitable (10)
 
-- [ ] Aurelia — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
-- [ ] Verdantia — PNG generado con alfa real, 1254 × 1254; opacidad corregida; resolución objetivo pendiente
+- [ ] Aurelia — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
+- [ ] Verdantia — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
 - [ ] Elysara — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
 - [ ] Thaloria — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
 - [ ] Aurora — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
@@ -27,7 +27,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Helados / Ice worlds (8)
 
-- [ ] Cryon — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
+- [ ] Cryon — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
 - [ ] Nivara — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
 - [ ] Frostveil — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
 - [ ] Glaciera — candidato procedural, 2048 × 2048 RGBA nativo; comprobación técnica básica superada, revisión artística/comercial pendiente
@@ -38,7 +38,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Desérticos y rocosos / Desert and rocky worlds (8)
 
-- [ ] Dunaris — concepto + recorte alfa de prueba, 1254 × 1254; no aprobado
+- [ ] Dunaris — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
 - [ ] Saharion — concepto IA recortado sin reescalado (405 × 405 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
 - [ ] Rhyolith — concepto IA recortado sin reescalado (1163 × 1163 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
 - [ ] Terrakor — concepto IA recortado sin reescalado (407 × 407 RGBA) + candidato procedural nativo 2048 × 2048 RGBA; QA técnico básico correcto, revisión artística/comercial pendiente
@@ -49,7 +49,7 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Volcánicos / Volcanic worlds (6)
 
-- [ ] Ignara — concepto con fondo; recorte pendiente, 1254 × 1254; no aprobado
+- [ ] Ignara — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
 - [ ] Pyroxis — concepto IA con máscara elíptica sin reescalado (484 × 484 RGBA) + alternativa procedural nativa 2048 × 2048 RGBA; QA técnico básico correcto, mejora artística y aprobación comercial pendientes
 - [ ] Cinderon — concepto IA con máscara elíptica sin reescalado (486 × 486 RGBA) + alternativa procedural nativa 2048 × 2048 RGBA; QA técnico básico correcto, mejora artística y aprobación comercial pendientes
 - [ ] Magmora — concepto IA con máscara elíptica sin reescalado (488 × 488 RGBA) + alternativa procedural nativa 2048 × 2048 RGBA; QA técnico básico correcto, mejora artística y aprobación comercial pendientes
@@ -58,12 +58,12 @@ Estado: especificación, no imágenes terminadas. Nombres provisionales internos
 
 ### Oceánicos / Ocean worlds (6)
 
-- [ ] Pelagia — concepto oceánico, individual, origen 1312 × 1199, PNG exportado 1161 × 1161 RGBA; resolución objetivo y aprobación pendientes
-- [ ] Aqualis — concepto oceánico, celda 512 × 512, PNG exportado 507 × 507 RGBA; resolución objetivo y aprobación pendientes
-- [ ] Neridia — concepto oceánico, individual, origen 1254 × 1254, PNG exportado 1270 × 1270 RGBA; resolución objetivo y aprobación pendientes
-- [ ] Tideon — concepto oceánico, celda 512 × 512, PNG exportado 515 × 515 RGBA; resolución objetivo y aprobación pendientes
-- [ ] Abyssara — concepto oceánico, celda 512 × 512, PNG exportado 514 × 514 RGBA; resolución objetivo y aprobación pendientes
-- [ ] Ceruleon — concepto oceánico, celda 512 × 512, PNG exportado 515 × 515 RGBA; resolución objetivo y aprobación pendientes
+- [ ] Pelagia — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
+- [ ] Aqualis — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
+- [ ] Neridia — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
+- [ ] Tideon — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
+- [ ] Abyssara — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
+- [ ] Ceruleon — concepto IA anterior conservado + alternativa procedural independiente nativa 2048 × 2048 RGBA (v0.3.3); revisión artística/comercial pendiente
 
 ### Gigantes gaseosos / Gas giants (6)
 
@@ -170,3 +170,7 @@ Cinco nuevos diseños, extraídos de una lámina IA RGBA 1536 × 1024 con transp
 - GW029 Ignara: candidato nuevo RGBA 1254 × 1254, máscara elíptica del original, alfa real, pendiente de revisión fina de borde y resolución nativa; original completo conservado en archivo histórico privado.
 - GW062 Glacial Aurora: reemplazo IA 1672 × 941 RGB sin firma aparente, exportación UHD ampliada, revisión pendiente. Imagen anterior conservada en histórico privado.
 - 70 candidatos únicos, 70 pendientes de revisión y 0 aprobados. Se mantienen los 39 candidatos técnicos a 2048 px nativos. Los dos bloqueos concretos han sido tratados, no equivale a aprobación de calidad. Véase `docs/AUDITORIA-02.md`.
+
+## Registro v0.3.3 — alternativas 2048
+
+11 nuevos PNG procedurales nativos, no ampliados, con QA básico superado. 50/50 planetas disponen de candidato técnico nativo; 0/70 recursos aprobados. Los conceptos anteriores se conservan y las miniaturas de los 11 mundos muestran todavía esos conceptos, identificados como variantes artísticas. Los 20 recursos complementarios siguen pendientes de resolución nativa objetivo. ZIP de mejoras y consolidado actualizados entregados por separado; no se publican originales en GitHub.

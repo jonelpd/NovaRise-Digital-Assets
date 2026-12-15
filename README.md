@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.3.1
+# NovaRise Digital Assets · prototipo 0.3.3
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -50,3 +50,6 @@ Auditoría inicial: 11 ZIP, 132 archivos gráficos, 70 diseños, cero duplicados
 
 ## v0.3.2
 Correcciones de Ignara y Glacial Aurora; miniaturas y estado de galería actualizados. 70 candidatos en revisión, 0 aprobados. ZIP consolidado y archivos de corrección entregados por separado. Sin indexación, compra ni cambios en NovaRise Games.
+
+## v0.3.3
+11 alternativas procedurales nativas de 2048 px; 50/50 planetas con candidato técnico, 0/70 aprobados. Se conservan conceptos anteriores; sus miniaturas se identifican como variantes artísticas. ZIP gráfico entregado aparte. Sin indexación ni compra.
