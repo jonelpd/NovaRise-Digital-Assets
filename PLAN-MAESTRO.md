@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.11 · versión web 0.3.7 · candidato comercial Planet Sprites 50 RC1
+Actualización: 15/12/2026 · fase 0.3.12 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -241,3 +241,10 @@ Actualización: 15/12/2026 · fase 0.3.11 · versión web 0.3.7 · candidato com
 - [x] El propietario aprueba expresamente las condiciones propuestas de licencia comercial: uso personal/comercial, modificación, múltiples proyectos, sin regalías ni atribución obligatoria, no exclusividad ni redistribución independiente; iguales condiciones para la muestra.
 - [x] Preparar Galactic-Worlds-50-Planets-v1.0.zip y Galactic-Worlds-5-Planets-Free-v1.0.zip, sustituyendo LICENSE-PROPOSED.txt por LICENSE.txt bilingüe y actualizando README.md. Verificar CRC, 155/13 archivos, 150/10 PNG con hashes originales y manifiestos intactos, muestra idéntica a sus equivalentes de pago y licencia idéntica en ambos. Los gráficos y demás archivos no cambian. Archivos privados, no se incorporan a GitHub.
 - [ ] Sustituir los RC1 en el borrador itch.io por v1.0; marcar únicamente la muestra como demo gratuita. Verificar descargas reales, declaración IA en metadatos, derechos/procedencia, configuración fiscal y cobros, prueba Godot y autorización de publicación. La aprobación de condiciones no equivale a verificación de titularidad ni autorización de publicación. Sin venta activa ni cambios visuales en la web GitHub Pages v0.3.7 o NovaRise Games.
+
+## v0.3.12 — prueba de descarga gratuita y cuenta habilitada para pagos
+
+- [x] Captura del propietario confirma sustitución de ambos RC1 por v1.0 en itch.io: Graphical assets, muestra marcada como demo gratuita y paquete completo no marcado como demo.
+- [x] Propietario confirma descarga satisfactoria de muestra gratuita desde itch.io y presencia de los 10 archivos gráficos esperados. Confirmación del usuario, no verificación remota ni cotejo de hashes del ZIP descargado. Descarga del paquete de pago y comprobación de LICENSE.txt en la copia descargada pendientes de confirmación específica.
+- [x] Capturas confirman método Collected by itch.io, paid later, datos fiscales On File y cuenta habilitada para aceptar pagos; PayPal conectado. Validación fiscal definitiva y retención efectiva pendientes; el registro indica una entrevista anterior, por lo que conviene confirmar versión con soporte. No se almacenan datos fiscales personales en el repositorio.
+- [ ] Reparto de ingresos aplazado por decisión del propietario; sin modificar comisión. Confirmar derechos/procedencia, declaración IA en metadatos, prueba de motor, revisión móvil, obligaciones fiscales españolas, descarga del paquete completo y autorización de publicación. Producto sigue en borrador; no activar ventas ni modificar NovaRise Games.
