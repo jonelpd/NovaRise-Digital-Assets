@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.3.7
+# NovaRise Digital Assets · candidato comercial 0.4.0
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -65,3 +65,6 @@ Primera regeneración individual IA: Aurora, 1254 × 1254 nativos, alfa corregid
 
 ## v0.3.7
 Candidato de lanzamiento privado Planet Sprites 50: 50 diseños, 150 PNG (256/512/tamaño de origen), muestra de 5, portada/catálogo reales, demo, manifiesto y licencia propuesta. 5 ampliaciones a 512; 30 diseños IA y 20 procedurales. Prueba Chromium en memoria exitosa; navegación local bloqueada, sin certificación de motores. Precio independiente propuesto $4.99; colección completa de 70 recursos mantiene precio previsto $9.99 y revisión. Sin compra ni publicación; originales no incluidos en GitHub.
+
+## v0.4.0 — rama comercial
+Galactic Worlds v1.0 integrado en portada y catálogo ES/EN, precio mínimo $4.99 y enlaces a la ficha de itch.io para compra y muestra. El paquete previsto de 70 recursos queda separado. Miniaturas históricas identificadas; sin originales de pago. `netlify.toml` despliega únicamente tres HTML. Conservar noindex hasta disponer de URL definitiva y validar la publicación. Véase `docs/DESPLIEGUE-COMERCIAL.md`. La rama main permanece como prototipo de GitHub Pages.
