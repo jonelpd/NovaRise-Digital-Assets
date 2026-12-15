@@ -1,4 +1,4 @@
-# NovaRise Digital Assets · prototipo 0.3.6
+# NovaRise Digital Assets · prototipo 0.3.7
 
 Proyecto independiente. No modifica NovaRise Games.
 
@@ -62,3 +62,6 @@ Laboratorio de integración privado (`tools/laboratorio.html`), 70 archivos veri
 
 ## v0.3.6
 Primera regeneración individual IA: Aurora, 1254 × 1254 nativos, alfa corregido; se conserva anterior de 2048. Galería actualizada, 70 archivos seleccionados verificados, 20 planetas de 2048 nativos. Los originales y los ZIP gráficos se entregan aparte; laboratorio v0.3.5 representa la selección anterior. Sin compra, indexación ni aprobación comercial.
+
+## v0.3.7
+Candidato de lanzamiento privado Planet Sprites 50: 50 diseños, 150 PNG (256/512/tamaño de origen), muestra de 5, portada/catálogo reales, demo, manifiesto y licencia propuesta. 5 ampliaciones a 512; 30 diseños IA y 20 procedurales. Prueba Chromium en memoria exitosa; navegación local bloqueada, sin certificación de motores. Precio independiente propuesto $4.99; colección completa de 70 recursos mantiene precio previsto $9.99 y revisión. Sin compra ni publicación; originales no incluidos en GitHub.

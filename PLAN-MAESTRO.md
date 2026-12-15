@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · versión web 0.3.6 · mejora artística de Aurora
+Actualización: 15/12/2026 · versión web 0.3.7 · candidato comercial Planet Sprites 50
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -203,3 +203,12 @@ Actualización: 15/12/2026 · versión web 0.3.6 · mejora artística de Aurora
 - [x] Seleccionar Aurora provisionalmente y mantener los otros 69 PNG sin cambios. ZIP de revisión de 73 archivos y ZIP de mejora de 6 archivos íntegros; verificar 70 rutas, dimensiones y hashes, sin duplicados exactos.
 - [x] Actualizar miniatura de Aurora a partir del PNG elegido (144 × 81 WebP), metadatos de galería, portadas bilingües e inventario; 20/50 planetas seleccionados a 2048 nativos, 30 por debajo. Se mantienen los 50 candidatos técnicos históricos.
 - [ ] Regenerar los otros 20 planetas procedurales. Edenis: el intento devolvió una infografía descartada; no se contabiliza como recurso. Revisar 30 planetas de menor resolución, 15 escenarios y 5 lunas/asteroides. Validar licencia y derechos, pruebas en juego y muestra gratuita. Las pruebas de integración v0.3.5 corresponden a la selección anterior. 0/70 aprobados. No publicar originales ni modificar NovaRise Games.
+
+## v0.3.7 — edición independiente Planet Sprites 50 · RC1
+
+- [x] Reabrir ZIP de selección v0.3.6, verificar 50 planetas, rutas, dimensiones y SHA-256. Inspección visual del catálogo real; no se regenera arte ni se presenta la colección como hiperrealista uniforme.
+- [x] Limpiar píxeles alfa=1 y RGB oculto; Verdantia tenía 49 píxeles alfa=1 en dos bordes. Normalizar sprites centrados con margen transparente, conservando los 50 tamaños de origen. 150 PNG RGBA: 50 a 256 px (reducciones), 50 a 512 px (5 ampliaciones: Aridia, Dusthaven, Ochreon, Saharion y Terrakor) y 50 a tamaño de origen (405–2048 px, 20 a 2048). 30 ilustraciones IA y 20 procedurales. 50 diseños, no 150 planetas.
+- [x] Verificar 150 decodificaciones, dimensiones y hashes; 100 sprites con borde exterior transparente, 450 comprobaciones de composición en tres fondos. ZIP principal íntegro de 155 archivos; incluye demo HTML, catálogo, manifiesto, README y borrador de licencia. Muestra íntegra de 13 archivos: 5 planetas, dos tamaños, documentación; 10 PNG idénticos a los de pago.
+- [x] Probar demo en Chromium con copia HTML en memoria y PNG reales embebidos: 50/50 a 256 y 512, filtro, selección y diseño 390 px, cero errores reportados. HTTP local bloqueado; apertura del ZIP local y pruebas Unity/Godot siguen pendientes.
+- [x] Preparar kit de lanzamiento (10 archivos): portada, catálogo real, ficha bilingüe, borrador de licencia y QA, capturas de demo. Proponer precio de 4,99 USD para esta edición independiente (sujeto a aprobación). Mantener plan de colección de 70 recursos a 9,99 USD, sin alterar sus imágenes ni declarar aprobada toda la colección.
+- [ ] Propietario: validar decisión de vender una edición de sprites 2D de estilo mixto, precio, derechos/procedencia y licencia propuesta; verificar fiscalidad/cobros, declarar uso de IA en itch.io, subir a borrador y comprobar descargas; realizar prueba de importación en motor de juego antes de publicación si procede. Sin publicación ni venta activa. No modificar NovaRise Games ni publicar archivos originales en GitHub.

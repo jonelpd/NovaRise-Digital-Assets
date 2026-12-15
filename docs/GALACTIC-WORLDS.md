@@ -182,3 +182,7 @@ Los registros anteriores documentan la producción histórica, no la selección 
 ## Selección vigente v0.3.6
 
 GW002 Aurora: nuevo arte individual IA 1254 × 1254 RGBA nativo con alfa corregido; SHA-256 c938ace08db5fa274ceaf65e7d62cdbe2fbc450c5cc1a40c290537a5ae5a976c. Se conserva el render anterior de 2048 px y el maestro IA. Los otros 69 recursos no cambian. 20 planetas seleccionados a 2048 px nativos, 30 por debajo; 0/70 aprobados. Las pruebas del laboratorio v0.3.5 se refieren a la selección anterior. La infografía generada al intentar Edenis queda descartada.
+
+## Edición independiente Planet Sprites 50 · RC1 (v0.3.7)
+
+Se deriva exclusivamente de los 50 planetas seleccionados en v0.3.6. No sustituye el inventario de 70 recursos ni altera la selección artística de la colección completa. El paquete RC1 privado incluye los 50 tamaños de origen limpios, 50 sprites de 256 px y 50 de 512 px. 20 orígenes de 2048 px, 30 de menor resolución; 5 ampliaciones de silueta a 512 px y 50 reducciones a 256. Arte IA 30, procedural 20. MANIFEST.csv de entrega contiene rutas, dimensiones, remuestreo y SHA-256. Muestra de 5 diseños en dos tamaños. Preparación técnica completada; aprobación comercial del propietario, licencia y derechos pendientes. No se vende todavía.
