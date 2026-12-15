@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.15 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
+Actualización: 15/12/2026 · fase 0.3.16 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -267,3 +267,10 @@ Actualización: 15/12/2026 · fase 0.3.15 · versión web 0.3.7 · candidato com
 - [x] Captura con aviso «Promo updated» confirma las cuatro imágenes promocionales incorporadas: social, favicon, wide cover 21:9 y logo transparente.
 - [x] El propietario decide omitir la prueba de descarga del paquete de pago; se registra como no ejecutada, no como superada. Descarga gratuita ya confirmada. Reparto de ingresos aplazado.
 - [ ] Antes de pasar a público: confirmar declaración IA en formulario principal, procedencia autorizada y obligaciones fiscales del titular; prueba Godot no ejecutada, sin alegar compatibilidad certificada. Confirmar URL pública y autorización de lanzamiento. Producto aún no confirmado como publicado; no modificar NovaRise Games ni activar enlaces de compra sin verificar destino.
+
+## v0.3.16 — primer producto publicado (15/12/2026)
+
+- [x] Verificación externa de perfil público y ficha https://novarisegames.itch.io/galactic-worlds : publicada el 15/12/2026 a las 14:49 UTC, categoría Assets, precio mínimo 4,99 USD, ZIP v1.0 de pago y muestra gratuita v1.0 listados. Declaración IA Code, Graphics y Text y declaración pública visibles.
+- [x] Confirmar enlace público exacto. No se realizó compra ni descarga del ZIP de pago (prueba omitida por decisión del propietario). No se confirma ninguna venta.
+- [ ] La ficha pública aún indica In development, enlace externo Blog y duración de sesión A few seconds. Recomendar Released si el producto v1.0 se considera terminado y corregir metadatos cuando sea posible. Prueba Godot pendiente; no afirmar certificación. Derechos, obligaciones fiscales españolas y validación efectiva de retenciones siguen sujetos a confirmación del titular. Reparto de ingresos aplazado.
+- [ ] Publicar anuncio devlog, preparar promoción y actualizar presencia web con enlace verificado en alojamiento compatible con finalidad comercial; no convertir GitHub Pages en tienda ni modificar NovaRise Games. Sin cambios en los binarios.
