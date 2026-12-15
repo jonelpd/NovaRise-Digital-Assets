@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.14 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
+Actualización: 15/12/2026 · fase 0.3.15 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -260,3 +260,10 @@ Actualización: 15/12/2026 · fase 0.3.14 · versión web 0.3.7 · candidato com
 - [x] Ampliar el proyecto privado Godot 4 para cubrir los 150 PNG de v1.0, incluidos los 50 de tamaño de origen; selector de tres tamaños, tres fondos y diagnóstico de carga y dimensiones. Añadir ejecutor Windows y guía de importación headless y revisión visual. ZIP privado de 158 entradas, CRC correcto, 150 PNG idénticos al producto y hashes del manifiesto verificados. No publicar los binarios.
 - [ ] Ejecución real pendiente: Godot no instalado y descarga bloqueada por falta de resolución DNS en el entorno. El código y el ejecutor no han sido probados en el motor; no declarar 150/150 importados. Ejecutar localmente y comprobar diagnóstico y galería.
 - [ ] Comprobar archivo de pago descargado mediante acceso de propietario o clave individual privada de itch.io (https://itch.io/docs/creators/download-keys), sin compra propia. Revisar metadatos de IA, licencia descargada, móvil, procedencia autorizada y obligaciones fiscales; solicitar autorización de publicación tras cierre de pendientes. Sin acceso autenticado del asistente a itch.io. Reparto de ingresos aplazado por decisión del propietario. Web visual y NovaRise Games intactas.
+
+## v0.3.15 — metadatos y promoción en itch.io (15/12/2026)
+
+- [x] Revisar Classification, Engines & tools, Release info y External links con el propietario; se recomienda no declarar motores sin pruebas ni licencias abiertas incompatibles con LICENSE.txt. Guardado final de esos campos no verificado independientemente.
+- [x] Captura con aviso «Promo updated» confirma las cuatro imágenes promocionales incorporadas: social, favicon, wide cover 21:9 y logo transparente.
+- [x] El propietario decide omitir la prueba de descarga del paquete de pago; se registra como no ejecutada, no como superada. Descarga gratuita ya confirmada. Reparto de ingresos aplazado.
+- [ ] Antes de pasar a público: confirmar declaración IA en formulario principal, procedencia autorizada y obligaciones fiscales del titular; prueba Godot no ejecutada, sin alegar compatibilidad certificada. Confirmar URL pública y autorización de lanzamiento. Producto aún no confirmado como publicado; no modificar NovaRise Games ni activar enlaces de compra sin verificar destino.
