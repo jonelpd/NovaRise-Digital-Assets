@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · versión web 0.3.7 · candidato comercial Planet Sprites 50
+Actualización: 15/12/2026 · fase 0.3.8 · versión web 0.3.7 · candidato comercial Planet Sprites 50 RC1
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -212,3 +212,11 @@ Actualización: 15/12/2026 · versión web 0.3.7 · candidato comercial Planet S
 - [x] Probar demo en Chromium con copia HTML en memoria y PNG reales embebidos: 50/50 a 256 y 512, filtro, selección y diseño 390 px, cero errores reportados. HTTP local bloqueado; apertura del ZIP local y pruebas Unity/Godot siguen pendientes.
 - [x] Preparar kit de lanzamiento (10 archivos): portada, catálogo real, ficha bilingüe, borrador de licencia y QA, capturas de demo. Proponer precio de 4,99 USD para esta edición independiente (sujeto a aprobación). Mantener plan de colección de 70 recursos a 9,99 USD, sin alterar sus imágenes ni declarar aprobada toda la colección.
 - [ ] Propietario: validar decisión de vender una edición de sprites 2D de estilo mixto, precio, derechos/procedencia y licencia propuesta; verificar fiscalidad/cobros, declarar uso de IA en itch.io, subir a borrador y comprobar descargas; realizar prueba de importación en motor de juego antes de publicación si procede. Sin publicación ni venta activa. No modificar NovaRise Games ni publicar archivos originales en GitHub.
+
+## v0.3.8 — segunda auditoría RC1 y adaptación a itch.io (15/12/2026)
+
+- [x] Recuperar los tres ZIP privados RC1 y verificar CRC, rutas, 150 PNG RGBA, dimensiones y SHA-256 contra el manifiesto: 50 diseños únicos; 150 hashes distintos; perímetros transparentes en todos los PNG. 10 PNG de muestra idénticos a los de pago. Licencia propuesta idéntica en los tres ZIP.
+- [x] Revisar hoja de 50 sprites reales a 512 px sobre fondos claros y oscuros. Se mantienen diferencias de estilo entre IA y procedurales; no vender como hiperrealismo uniforme. Detectados 4361 valores de canal RGB no nulos bajo alfa cero en sprites normalizados; no afectan composición alfa correcta. No se modifican binarios ni hashes.
+- [x] Preparar portada de listado 630 × 500 con sprites reales, conservar panorámica 1280 × 720 y ampliar kit privado a 14 archivos con informe y CSV de segunda auditoría. Referencia: https://itch.io/docs/creators/getting-started . Precio propuesto 4,99 USD, sin cambios; comparación orientativa con Pixel Planets a 3 USD y listados de itch.io, no equivalencia exacta ni previsión de ventas.
+- [ ] Navegación local y HTTPS interceptado bloqueados por política Chromium; no se valida la apertura local. No hay Unity/Godot instalados; prueba de motor pendiente. Mantener licencia propuesta y confirmar derechos, precio, identidad fiscal y cobros; crear borrador itch.io, declarar IA en categorías aplicables y comprobar descargas antes de autorizar publicación. Sin ventas activas.
+- Solo documentación en GitHub; la web conserva su código visual v0.3.7, noindex y ninguna compra. Archivos comerciales privados y NovaRise Games intacta.
