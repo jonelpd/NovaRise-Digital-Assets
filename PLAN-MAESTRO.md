@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.9 · versión web 0.3.7 · candidato comercial Planet Sprites 50 RC1
+Actualización: 15/12/2026 · fase 0.3.10 · versión web 0.3.7 · candidato comercial Planet Sprites 50 RC1
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -228,3 +228,10 @@ Actualización: 15/12/2026 · fase 0.3.9 · versión web 0.3.7 · candidato come
 - [x] Preparar proyecto QA privado Godot 4.x con 100 PNG originales, 50 tarjetas, selector de tamaño 256/512 y tres fondos, comprobación de carga y dimensiones y salida de diagnóstico. Verificar CRC y coincidencia binaria de las 100 texturas. Sin ejecutar Godot: no hay motor instalado, no equivale a aprobación de integración. No subir al repositorio ni distribuir el proyecto QA.
 - [x] Consultar documentación oficial de itch.io sobre acceso Draft, precio, pagos y declaración IA. Recomendar Collected by itch.io si elegible; requiere Tax Interview y no sustituye obligaciones fiscales españolas. https://itch.io/docs/creators/payments ; https://itch.io/docs/creators/access-control ; https://itch.io/docs/creators/quality-guidelines#ai-disclosure .
 - [ ] Ejecutar proyecto QA en Godot 4 y confirmar 100/100 importaciones y revisión visual; propietario debe confirmar licencia, procedencia, precio, cobros y obligaciones fiscales. Después preparar ZIP con licencia aprobada y README actualizado, crear borrador itch.io, comprobar descargas y autorizar publicación. Sin conexión autenticada a itch.io disponible: no se creó borrador remoto ni venta activa. No modificar web visual v0.3.7 ni NovaRise Games.
+
+## v0.3.10 — ficha itch.io guardada en borrador (15/12/2026)
+
+- [x] Confirmar mediante capturas del propietario la ficha guardada en borrador de Galactic Worlds — 50 Planet Sprites: cuenta NovaRiseGames, clasificación asset pack, precio mínimo 4,99 USD, ZIP RC1 de pago y muestra RC1 marcada como demo gratuita, ambos con subida exitosa. Descripción inglesa, aviso IA en el texto, comentarios y material promocional visibles.
+- [x] Personalizar tema de itch.io con paleta espacial, banner y fondo promocionales generados por IA; eliminar título duplicado y guardar. El banner es arte promocional, no una prueba de los sprites entregados; el catálogo muestra los recursos. Se aprecia repetición del fondo en los bordes, ajuste opcional pendiente.
+- [x] Releer LICENSE-PROPOSED.txt y README.md de los ZIP RC1: licencia sigue expresamente en borrador. Sin cambios en los binarios.
+- [ ] Confirmar declaración IA en metadatos de itch.io (no visible en capturas finales), derechos/procedencia, aprobación expresa de la licencia por vendedor, identidad fiscal y cobros. Sustituir licencia y README de ambos ZIP por versiones aprobadas y verificar descargas, prueba Godot y presentación móvil. No publicar ni activar ventas antes de aprobación. Sin acceso autenticado del asistente a itch.io; comprobación basada en capturas, no en inspección remota. Web GitHub Pages v0.3.7 y NovaRise Games intactas.
