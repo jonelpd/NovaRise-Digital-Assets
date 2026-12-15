@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.17 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
+Actualización: 15/12/2026 · fase 0.4.0 · prototipo público 0.3.7 · rama comercial 0.4.0 · candidato comercial Planet Sprites 50 v1.0
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -281,3 +281,11 @@ Actualización: 15/12/2026 · fase 0.3.17 · versión web 0.3.7 · candidato com
 - [x] Crear `docs/LANZAMIENTO-GALACTIC-WORLDS.md` con devlog en inglés, textos para Facebook, X y Telegram, calendario de siete días y métricas de producto. Presupuesto inicial propuesto 0 EUR; sin descuento ni modificación del reparto.
 - [x] Revisar `index.html` y README: la web actual permanece como prototipo noindex; los límites de GitHub Pages excluyen sitios principalmente comerciales. Mantener código fuente independiente y preparar migración a alojamiento compatible antes de activar la tienda y SEO. No se modifican los HTML públicos ni NovaRise Games.
 - [ ] Publicar devlog y campaña en canales autorizados; no hay acceso autenticado a itch.io ni se han publicado anuncios. Verificar indexación, revisar métricas de siete días y decidir alojamiento comercial. Continúan los pendientes registrados en v0.3.16.
+
+## v0.4.0 — integración comercial de Galactic Worlds (15/12/2026)
+
+- [x] El propietario confirma que publicó el devlog de lanzamiento. Sin verificación externa de ese post; el perfil público de itch.io sí confirma Galactic Worlds y precio mínimo 4,99 USD.
+- [x] Crear rama `commercial-v0.4.0` desde main. Integrar ficha en portada y catálogo ES/EN con 50 diseños, 150 PNG, siete categorías, licencia comercial, muestra gratuita y cuatro enlaces por idioma a la ficha pública exacta. La muestra y la compra se realizan en itch.io. Separar Vol. 1 previsto de 70 recursos y precio orientativo $9.99; actualizar FAQ, metadescripciones y estados. Miniaturas de la galería histórica etiquetadas; no confundir con catálogo comercial final.
+- [x] Verificación estática tras guardar: siete tarjetas por idioma, cuatro enlaces al producto, sin IDs duplicados ni destinos de anclas internas ausentes, lógica JS de filtros intacta, noindex conservado. No se ejecutó navegador ni se verificó despliegue. No se alteraron PNG comerciales ni la web NovaRise Games.
+- [x] Añadir `netlify.toml` y guía de despliegue en rama comercial: copiar únicamente las tres páginas HTML públicas a dist. Netlify propuesto, plan comercial y límites por confirmar por titular. Mantener main como prototipo de GitHub Pages; no publicar rama comercial allí por restricciones de alojamiento. 
+- [ ] Conectar alojamiento, seleccionar rama comercial, validar web en móvil/escritorio y enlaces, establecer dominio definitivo, revisar requisitos legales y fiscales; activar SEO canonical/hreflang/sitemap/robots cuando corresponda. Sin acceso autenticado a hosting, despliegue pendiente. Derechos, prueba Godot y retención efectiva pendientes; descarga de pago omitida y reparto aplazado por decisión del propietario.
