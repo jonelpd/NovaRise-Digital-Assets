@@ -1,6 +1,6 @@
 # Plan maestro · NovaRise Digital Assets
 
-Actualización: 15/12/2026 · fase 0.3.13 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
+Actualización: 15/12/2026 · fase 0.3.14 · versión web 0.3.7 · candidato comercial Planet Sprites 50 v1.0
 
 - [x] Definir independencia de NovaRise Games y arquitectura estática.
 - [x] Consultar el CSS original de solo lectura y adoptar su paleta.
@@ -254,3 +254,9 @@ Actualización: 15/12/2026 · fase 0.3.13 · versión web 0.3.7 · candidato com
 - [x] Cotejar MANIFEST.csv de v1.0, inventario y ZIP de selección v0.3.6: 50 tipos de creación y hashes históricos coincidentes; 50 PNG fuente idénticos píxel a píxel tras limpieza alfa=1 y RGB bajo alfa cero; 150 hashes de distribución verificados. Los 20 procedurales coinciden con los PNG originales de lotes 02, 05 y 06. Revisar los tres scripts: sin lectura observada de texturas externas; no se ejecutaron nuevamente. 30 diseños IA documentados, sin comprobación exhaustiva de prompts/insumos. Informe y CSV de trazabilidad entregados en privado.
 - [x] Revisar hoja de 50 sprites reales: sin marcas o firmas evidentes; no se hizo búsqueda inversa ni certificación de titularidad. Licencias v1.0 idénticas en ambos ZIP; diez PNG gratuitos idénticos a los de pago. Consultar condiciones europeas OpenAI, términos y declaración IA itch.io, arts. 5 y 10 LPI española. Licencia limitada a derechos legítimos; no prometer exclusividad ni garantía de copyright de IA.
 - [ ] Titular debe confirmar procedencia autorizada e insumos sin material ajeno no autorizado; verificar metadatos IA y distinguir arte promocional de sprites descargables. Pendientes prueba Godot, descarga de pago, LICENSE.txt de muestra descargada, revisión móvil, obligaciones fiscales españolas y autorización final de publicación. Retención efectiva y validación fiscal pendientes; reparto de ingresos aplazado. Sin modificaciones de paquetes, publicación ni cambios a NovaRise Games.
+
+## v0.3.14 — ampliación de QA de motor y revisión previa al lanzamiento (15/12/2026)
+
+- [x] Ampliar el proyecto privado Godot 4 para cubrir los 150 PNG de v1.0, incluidos los 50 de tamaño de origen; selector de tres tamaños, tres fondos y diagnóstico de carga y dimensiones. Añadir ejecutor Windows y guía de importación headless y revisión visual. ZIP privado de 158 entradas, CRC correcto, 150 PNG idénticos al producto y hashes del manifiesto verificados. No publicar los binarios.
+- [ ] Ejecución real pendiente: Godot no instalado y descarga bloqueada por falta de resolución DNS en el entorno. El código y el ejecutor no han sido probados en el motor; no declarar 150/150 importados. Ejecutar localmente y comprobar diagnóstico y galería.
+- [ ] Comprobar archivo de pago descargado mediante acceso de propietario o clave individual privada de itch.io (https://itch.io/docs/creators/download-keys), sin compra propia. Revisar metadatos de IA, licencia descargada, móvil, procedencia autorizada y obligaciones fiscales; solicitar autorización de publicación tras cierre de pendientes. Sin acceso autenticado del asistente a itch.io. Reparto de ingresos aplazado por decisión del propietario. Web visual y NovaRise Games intactas.
